@@ -3307,13 +3307,13 @@
 },
 "R26BK01853635": {
 "no": "R26BK01853635",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "취소공고",
 "biz": "용역",
 "title": "2023~2026년 종로구 재정운영 진단용역",
 "org": "서울특별시 종로구",
 "dem": "서울특별시 종로구",
-"posted": "2026-11-24 18:02:30",
+"posted": "2026-11-30 13:46:23",
 "close": "2026-12-07 17:00:00",
 "open": "2026-12-14 13:00:00",
 "method": "제한경쟁",
@@ -3322,10 +3322,10 @@
 "lic": [
 "회계법인/1200"
 ],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853635&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853635&bidPbancOrd=001",
 "found": "2026-11-24 18:53",
 "changed": "",
-"status": "open"
+"status": "cancelled"
 },
 "R26BK01854593": {
 "no": "R26BK01854593",
@@ -3685,6 +3685,170 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864383&bidPbancOrd=000",
 "found": "2026-11-30 11:37",
+"changed": "",
+"status": "open"
+},
+"R26BK01861086": {
+"no": "R26BK01861086",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026 회계연도 재무결산 자문용역",
+"org": "산업통상부",
+"dem": "산업통상부",
+"posted": "2026-11-30 13:51:08",
+"close": "2026-12-11 10:00:00",
+"open": "2026-12-11 11:00:00",
+"method": "제한경쟁",
+"budget": "50000000",
+"kw": [
+"회계",
+"재무",
+"자문"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861086&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01865605": {
+"no": "R26BK01865605",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 급여 위탁용역 및 2026년 연말정산 용역",
+"org": "국방기술진흥연구소",
+"dem": "국방기술진흥연구소",
+"posted": "2026-11-30 15:16:51",
+"close": "2026-12-11 11:00:00",
+"open": "2026-12-11 12:00:00",
+"method": "제한경쟁",
+"budget": "70000000",
+"kw": [],
+"lic": [
+"공인회계사사무소/3601",
+"세무법인/3724",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865605&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01865717": {
+"no": "R26BK01865717",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "부산신용보증재단 부동산 가격자문 용역 수의계약 견적제출 안내공고",
+"org": "부산신용보증재단",
+"dem": "부산신용보증재단",
+"posted": "2026-11-30 15:29:01",
+"close": "2026-12-04 10:00:00",
+"open": "2026-12-04 11:00:00",
+"method": "수의계약",
+"budget": "64251000",
+"kw": [
+"자문"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865717&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01864705": {
+"no": "R26BK01864705",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "공적주택 공급을 위한 매입임대 등 원가 검증 용역",
+"org": "국토교통부",
+"dem": "국토교통부",
+"posted": "2026-11-30 17:18:40",
+"close": "2026-12-11 10:00:00",
+"open": "2026-12-11 11:00:00",
+"method": "제한경쟁",
+"budget": "200000000",
+"kw": [
+"원가"
+],
+"lic": [
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864705&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01781422": {
+"no": "R26BK01781422",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026~2028사업연도 세무조정 용역",
+"org": "한국농어촌공사",
+"dem": "한국농어촌공사",
+"posted": "2026-11-30 17:19:52",
+"close": "2026-12-16 10:00:00",
+"open": "2026-12-16 11:00:00",
+"method": "제한경쟁",
+"budget": "257807000",
+"kw": [
+"세무"
+],
+"lic": [
+"세무법인/3724",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01781422&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01866947": {
+"no": "R26BK01866947",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2027년 서울 영테크 재무정보시스템 운영 및 유지관리 용역",
+"org": "서울특별시",
+"dem": "서울특별시",
+"posted": "2026-11-30 17:41:39",
+"close": "2026-12-11 16:00:00",
+"open": "2026-12-11 17:00:00",
+"method": "제한경쟁",
+"budget": "213241000",
+"kw": [
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866947&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01865734": {
+"no": "R26BK01865734",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 시내버스 표준운송원가 정산시스템 유지보수 용역",
+"org": "대구광역시",
+"dem": "대구광역시",
+"posted": "2026-11-30 17:51:28",
+"close": "2026-12-11 10:00:00",
+"open": "2026-12-11 11:00:00",
+"method": "제한경쟁",
+"budget": "49961000",
+"kw": [
+"원가",
+"운송원가"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865734&bidPbancOrd=000",
+"found": "2026-11-30 17:58",
 "changed": "",
 "status": "open"
 }
