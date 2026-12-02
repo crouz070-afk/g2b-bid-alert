@@ -210,77 +210,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01784456": {
-"no": "R26BK01784456",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 소득 관련 세무업무 일원화 수행 용역",
-"org": "한국생산기술연구원",
-"dem": "한국생산기술연구원",
-"posted": "2026-10-21 16:50:30",
-"close": "2026-11-02 10:00:00",
-"open": "2026-11-02 11:00:00",
-"method": "제한경쟁",
-"budget": "19350000",
-"kw": [
-"세무"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01784456&bidPbancOrd=000",
-"found": "2026-10-21 18:22",
-"changed": "",
-"status": "open"
-},
-"R26BK01783726": {
-"no": "R26BK01783726",
-"ord": "001",
-"kind": "변경공고",
-"biz": "용역",
-"title": "리스크관리, 공시제도, 현금흐름 검토를 위한 회계법인 선임 입찰공고",
-"org": "정보통신공제조합",
-"dem": "정보통신공제조합",
-"posted": "2026-10-21 16:11:02",
-"close": "2026-11-02 11:00:00",
-"open": "2026-11-02 14:00:00",
-"method": "제한경쟁",
-"budget": "90000000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783726&bidPbancOrd=001",
-"found": "2026-10-21 18:22",
-"changed": "",
-"status": "open"
-},
-"R26BK01783447": {
-"no": "R26BK01783447",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "IBK금융그룹 2027~2029 회계연도 외부감사인 선임",
-"org": "중소기업은행",
-"dem": "중소기업은행",
-"posted": "2026-10-21 14:00:29",
-"close": "",
-"open": "2026-11-02 10:00:00",
-"method": "제한경쟁",
-"budget": "12636000000",
-"kw": [
-"회계",
-"감사"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783447&bidPbancOrd=000",
-"found": "2026-10-21 18:22",
-"changed": "",
-"status": "open"
-},
 "R26BK01784949": {
 "no": "R26BK01784949",
 "ord": "000",
@@ -322,28 +251,6 @@
 "회계법인/1200"
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01787051&bidPbancOrd=000",
-"found": "2026-10-22 18:11",
-"changed": "",
-"status": "open"
-},
-"R26BK01785712": {
-"no": "R26BK01785712",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "(재공고)2025~2026년 공공건축물 그린리모델링 사업지원을 위한 정산서류 검토 및 정산보고서 검증 위탁용역",
-"org": "국토안전관리원",
-"dem": "국토안전관리원",
-"posted": "2026-10-22 11:37:02",
-"close": "2026-11-02 12:00:00",
-"open": "2026-11-02 13:00:00",
-"method": "제한경쟁",
-"budget": "240000000",
-"kw": [],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01785712&bidPbancOrd=000",
 "found": "2026-10-22 18:11",
 "changed": "",
 "status": "open"
@@ -4079,6 +3986,265 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871019&bidPbancOrd=000",
 "found": "2026-12-01 19:28",
+"changed": "",
+"status": "open"
+},
+"R26BK01869377": {
+"no": "R26BK01869377",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2027년 재외공관 회계행정시스템 운영관리 및 개선",
+"org": "조달청 서울지방조달청",
+"dem": "외교부",
+"posted": "2026-12-02 08:50:18",
+"close": "2026-12-15 10:00:00",
+"open": "2026-12-15 11:00:00",
+"method": "제한경쟁",
+"budget": "1831846000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869377&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01859512": {
+"no": "R26BK01859512",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026년도 연말정산 위탁 용역",
+"org": "인천국제공항보안 주식회사",
+"dem": "인천국제공항보안 주식회사",
+"posted": "2026-12-02 09:52:08",
+"close": "2026-12-10 14:00:00",
+"open": "2026-12-10 15:00:00",
+"method": "제한경쟁",
+"budget": "16500",
+"kw": [],
+"lic": [
+"공인회계사사무소/3601",
+"세무법인/3724",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859512&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01872232": {
+"no": "R26BK01872232",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년도 더-바른(감사정보시스템) 유지관리 용역",
+"org": "대구광역시교육청",
+"dem": "대구광역시교육청",
+"posted": "2026-12-02 10:34:37",
+"close": "2026-12-09 10:00:00",
+"open": "2026-12-09 11:00:00",
+"method": "수의계약",
+"budget": "59223000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872232&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01872559": {
+"no": "R26BK01872559",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2027년 예산재무회계시스템(ERP) 유지관리 용역",
+"org": "영화진흥위원회",
+"dem": "영화진흥위원회",
+"posted": "2026-12-02 11:23:59",
+"close": "2026-12-14 14:00:00",
+"open": "2026-12-14 15:00:00",
+"method": "제한경쟁",
+"budget": "59972966",
+"kw": [
+"회계",
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872559&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01873209": {
+"no": "R26BK01873209",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "법인세 환급 및 자문용역",
+"org": "일산대교주식회사",
+"dem": "일산대교주식회사",
+"posted": "2026-12-02 14:30:16",
+"close": "2026-12-17 14:00:00",
+"open": "2026-12-17 15:00:00",
+"method": "일반경쟁",
+"budget": "291500000",
+"kw": [
+"자문"
+],
+"lic": [
+"세무법인/3724",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873209&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01873478": {
+"no": "R26BK01873478",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026년 회계연도 결산감사 용역",
+"org": "대구경북과학기술원",
+"dem": "대구경북과학기술원",
+"posted": "2026-12-02 14:54:23",
+"close": "2026-12-08 12:00:00",
+"open": "2026-12-08 13:00:00",
+"method": "제한경쟁",
+"budget": "33100000",
+"kw": [
+"회계"
+],
+"lic": [
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873478&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01872743": {
+"no": "R26BK01872743",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 아스콘 원가계산 용역계약 요청",
+"org": "조달청 대전지방조달청",
+"dem": "조달청",
+"posted": "2026-12-02 16:40:50",
+"close": "2026-12-15 10:00:00",
+"open": "2026-12-15 11:00:00",
+"method": "제한경쟁",
+"budget": "168303520",
+"kw": [
+"원가"
+],
+"lic": [
+"원가계산용역기관(기재부기준)/3612"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872743&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01872798": {
+"no": "R26BK01872798",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2027년도 세무 자문 및 신고 용역",
+"org": "부산항만공사",
+"dem": "부산항만공사",
+"posted": "2026-12-02 17:20:13",
+"close": "2026-12-14 10:00:00",
+"open": "2026-12-14 11:00:00",
+"method": "제한경쟁",
+"budget": "111017500",
+"kw": [
+"세무",
+"자문"
+],
+"lic": [
+"세무법인/3724",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872798&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01874677": {
+"no": "R26BK01874677",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "국민건강보험공단 자금운용 투자자문사 선정",
+"org": "국민건강보험공단",
+"dem": "국민건강보험공단",
+"posted": "2026-12-02 17:47:43",
+"close": "2026-12-08 11:00:00",
+"open": "2026-12-08 13:00:00",
+"method": "제한경쟁",
+"budget": "192000000",
+"kw": [
+"자문"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874677&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01874754": {
+"no": "R26BK01874754",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "굿뜨래페이 회계정산 검증 용역",
+"org": "충청남도 부여군",
+"dem": "충청남도 부여군",
+"posted": "2026-12-02 18:03:15",
+"close": "2026-12-14 17:00:00",
+"open": "2026-12-14 18:00:00",
+"method": "일반경쟁",
+"budget": "150000000",
+"kw": [
+"회계"
+],
+"lic": [
+"공인회계사사무소/3601",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874754&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
+"changed": "",
+"status": "open"
+},
+"R26BK01871954": {
+"no": "R26BK01871954",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "감사 내부통제체계 고도화 용역",
+"org": "(주)강원랜드",
+"dem": "(주)강원랜드",
+"posted": "2026-12-02 19:31:45",
+"close": "2026-12-03 12:00:00",
+"open": "2026-12-03 13:00:00",
+"method": "수의계약",
+"budget": "54846000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871954&bidPbancOrd=000",
+"found": "2026-12-02 19:42",
 "changed": "",
 "status": "open"
 }
