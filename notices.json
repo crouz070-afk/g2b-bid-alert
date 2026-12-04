@@ -71,28 +71,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01768857": {
-"no": "R26BK01768857",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026~2028 회계연도 용인도시공사 회계감사 용역",
-"org": "용인도시공사",
-"dem": "용인도시공사",
-"posted": "2026-10-14 13:13:38",
-"close": "2026-11-04 17:00:00",
-"open": "2026-11-04 18:00:00",
-"method": "일반경쟁",
-"budget": "135435600",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01768857&bidPbancOrd=000",
-"found": "2026-10-14 13:15",
-"changed": "",
-"status": "open"
-},
 "R26BK01778242": {
 "no": "R26BK01778242",
 "ord": "000",
@@ -111,30 +89,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01778242&bidPbancOrd=000",
-"found": "2026-10-19 20:09",
-"changed": "",
-"status": "open"
-},
-"R26BK01777746": {
-"no": "R26BK01777746",
-"ord": "001",
-"kind": "변경공고",
-"biz": "용역",
-"title": "2026~2027회계연도 서울대학교 산학협력단 회계감사 용역",
-"org": "서울대학교산학협력단",
-"dem": "서울대학교산학협력단",
-"posted": "2026-10-28 10:18:16",
-"close": "2026-11-04 10:00:00",
-"open": "2026-11-04 11:00:00",
-"method": "일반경쟁",
-"budget": "130000000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01777746&bidPbancOrd=001",
 "found": "2026-10-19 20:09",
 "changed": "",
 "status": "open"
@@ -160,28 +114,6 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01781671&bidPbancOrd=000",
 "found": "2026-10-21 09:39",
-"changed": "",
-"status": "open"
-},
-"R26BK01784949": {
-"no": "R26BK01784949",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026~2027년 한국천문연구원 주요사업 및 자체연구개발사업 위탁 정산 용역",
-"org": "한국천문연구원",
-"dem": "한국천문연구원",
-"posted": "2026-10-21 20:35:04",
-"close": "2026-11-04 10:00:00",
-"open": "2026-11-04 11:00:00",
-"method": "제한경쟁",
-"budget": "100000000",
-"kw": [],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01784949&bidPbancOrd=000",
-"found": "2026-10-22 08:43",
 "changed": "",
 "status": "open"
 },
@@ -594,28 +526,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01793148&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
-"R26BK01793111": {
-"no": "R26BK01793111",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "(회계연도 개시 전)2027년 거제시 배수펌프장 등 관리대행 용역",
-"org": "경상남도 거제시",
-"dem": "경상남도 거제시",
-"posted": "2026-10-27 11:04:46",
-"close": "2026-11-04 10:00:00",
-"open": "2026-11-04 11:00:00",
-"method": "제한경쟁",
-"budget": "495000000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01793111&bidPbancOrd=000",
 "found": "2026-10-28 18:27",
 "changed": "",
 "status": "open"
@@ -4179,13 +4089,13 @@
 },
 "R26BK01877861": {
 "no": "R26BK01877861",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "취소공고",
 "biz": "용역",
 "title": "2027년 한국주택금융공사 정보화사업 원가계산 용역",
 "org": "한국주택금융공사",
 "dem": "한국주택금융공사",
-"posted": "2026-12-03 16:54:35",
+"posted": "2026-12-04 11:24:58",
 "close": "2026-12-11 10:00:00",
 "open": "2026-12-11 11:00:00",
 "method": "제한경쟁",
@@ -4196,10 +4106,10 @@
 "lic": [
 "원가계산용역기관(기재부기준)/3612"
 ],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877861&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877861&bidPbancOrd=001",
 "found": "2026-12-03 23:59",
 "changed": "",
-"status": "open"
+"status": "cancelled"
 },
 "R26BK01878038": {
 "no": "R26BK01878038",
@@ -4382,6 +4292,74 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863640&bidPbancOrd=000",
 "found": "2026-12-03 23:59",
+"changed": "",
+"status": "open"
+},
+"R26BK01879848": {
+"no": "R26BK01879848",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 한국주택금융공사 정보화사업 원가계산 용역",
+"org": "한국주택금융공사",
+"dem": "한국주택금융공사",
+"posted": "2026-12-04 11:43:46",
+"close": "2026-12-15 10:00:00",
+"open": "2026-12-15 11:00:00",
+"method": "제한경쟁",
+"budget": "41947000",
+"kw": [
+"원가"
+],
+"lic": [
+"원가계산용역기관(기재부기준)/3612"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879848&bidPbancOrd=000",
+"found": "2026-12-04 17:43",
+"changed": "",
+"status": "open"
+},
+"R26BK01880222": {
+"no": "R26BK01880222",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2027년도 미충족의료수요 기반 의료제품 설계서 임상전문가 자문 운영 용역",
+"org": "재단법인범부처전주기의료기기연구개발사업단",
+"dem": "재단법인범부처전주기의료기기연구개발사업단",
+"posted": "2026-12-04 14:06:55",
+"close": "2026-12-15 10:00:00",
+"open": "2026-12-15 11:00:00",
+"method": "제한경쟁",
+"budget": "228500000",
+"kw": [
+"자문"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880222&bidPbancOrd=000",
+"found": "2026-12-04 17:43",
+"changed": "",
+"status": "open"
+},
+"R26BK01881064": {
+"no": "R26BK01881064",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026년도 과총 학술활동지원사업 및 재외과학기술자교류지원사업·지역과학기술활동강화사업 회계정산",
+"org": "한국과학기술단체총연합회",
+"dem": "한국과학기술단체총연합회",
+"posted": "2026-12-04 17:25:56",
+"close": "2026-12-15 16:00:00",
+"open": "2026-12-15 17:00:00",
+"method": "일반경쟁",
+"budget": "37000000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881064&bidPbancOrd=000",
+"found": "2026-12-04 17:43",
 "changed": "",
 "status": "open"
 }
