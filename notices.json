@@ -140,28 +140,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01787852": {
-"no": "R26BK01787852",
-"ord": "001",
-"kind": "취소공고",
-"biz": "용역",
-"title": "선박해양플랜트연구소 기본사업 및 자체연구사업 연구비 위탁정산 용역(2026-2027년)",
-"org": "조달청 대전지방조달청",
-"dem": "한국해양과학기술원 부설 선박해양플랜트연구소",
-"posted": "2026-10-23 17:43:17",
-"close": "2026-11-05 10:00:00",
-"open": "2026-11-05 11:00:00",
-"method": "제한경쟁",
-"budget": "111146000",
-"kw": [],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01787852&bidPbancOrd=001",
-"found": "2026-10-24 09:31",
-"changed": "",
-"status": "cancelled"
-},
 "R26BK01791842": {
 "no": "R26BK01791842",
 "ord": "000",
@@ -430,32 +408,6 @@
 "회계법인/1200"
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01796846&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
-"R26BK01790275": {
-"no": "R26BK01790275",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027~2029 회계연도 회계감사 및 세무조정 용역",
-"org": "코레일테크주식회사",
-"dem": "코레일테크주식회사",
-"posted": "2026-10-28 13:19:49",
-"close": "2026-11-05 10:00:00",
-"open": "2026-11-05 11:00:00",
-"method": "제한경쟁",
-"budget": "135553000",
-"kw": [
-"회계",
-"감사",
-"세무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790275&bidPbancOrd=000",
 "found": "2026-10-28 18:27",
 "changed": "",
 "status": "open"
