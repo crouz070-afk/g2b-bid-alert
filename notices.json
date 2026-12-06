@@ -93,75 +93,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01781671": {
-"no": "R26BK01781671",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년 블록체인 지원사업 등 회계정산",
-"org": "한국인터넷진흥원",
-"dem": "한국인터넷진흥원",
-"posted": "2026-10-20 15:56:01",
-"close": "",
-"open": "2026-11-06 14:00:00",
-"method": "제한경쟁",
-"budget": "46600000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01781671&bidPbancOrd=000",
-"found": "2026-10-21 09:39",
-"changed": "",
-"status": "open"
-},
-"R26BK01787051": {
-"no": "R26BK01787051",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "(재공고)인천국제공항 지방세 절세방안 발굴 및 환급 용역",
-"org": "인천국제공항공사",
-"dem": "인천국제공항공사",
-"posted": "2026-10-22 17:27:51",
-"close": "2026-11-06 16:00:00",
-"open": "2026-11-06 17:00:00",
-"method": "일반경쟁",
-"budget": "499400000",
-"kw": [],
-"lic": [
-"세무법인/3724",
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01787051&bidPbancOrd=000",
-"found": "2026-10-22 18:11",
-"changed": "",
-"status": "open"
-},
-"R26BK01791842": {
-"no": "R26BK01791842",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "한국전기공사협회 부동산 매입자문 용역",
-"org": "한국전기공사협회",
-"dem": "한국전기공사협회",
-"posted": "2026-10-26 18:00:38",
-"close": "",
-"open": "2026-11-06 16:00:00",
-"method": "제한경쟁",
-"budget": "0",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01791842&bidPbancOrd=000",
-"found": "2026-10-27 10:08",
-"changed": "",
-"status": "open"
-},
 "R26BK01791681": {
 "no": "R26BK01791681",
 "ord": "000",
@@ -227,31 +158,6 @@
 "회계법인/1200"
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790170&bidPbancOrd=001",
-"found": "2026-10-27 10:08",
-"changed": "",
-"status": "open"
-},
-"R26BK01790083": {
-"no": "R26BK01790083",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년도 InnoCORE 연구과제 회계정산 용역",
-"org": "한국과학기술원",
-"dem": "한국과학기술원",
-"posted": "2026-10-26 10:11:40",
-"close": "",
-"open": "2026-11-06 14:00:00",
-"method": "제한경쟁",
-"budget": "50000000",
-"kw": [
-"회계"
-],
-"lic": [
-"공인회계사사무소/3601",
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790083&bidPbancOrd=000",
 "found": "2026-10-27 10:08",
 "changed": "",
 "status": "open"
@@ -734,28 +640,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804297&bidPbancOrd=000",
 "found": "2026-11-02 16:49",
-"changed": "",
-"status": "open"
-},
-"R26BK01804755": {
-"no": "R26BK01804755",
-"ord": "001",
-"kind": "변경공고",
-"biz": "용역",
-"title": "가락우창아파트 재건축정비사업조합 외부회계감사 용역",
-"org": "서울특별시 송파구",
-"dem": "서울특별시 송파구",
-"posted": "2026-11-02 18:13:05",
-"close": "2026-11-06 15:00:00",
-"open": "2026-11-06 16:00:00",
-"method": "수의계약",
-"budget": "4800000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804755&bidPbancOrd=001",
-"found": "2026-11-02 17:45",
 "changed": "",
 "status": "open"
 },
