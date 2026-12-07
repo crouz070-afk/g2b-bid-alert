@@ -3971,15 +3971,15 @@
 },
 "R26BK01878462": {
 "no": "R26BK01878462",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "변경공고",
 "biz": "용역",
 "title": "2026년도 연말정산 위탁 시행용역",
 "org": "한국공항공사",
 "dem": "한국공항공사",
-"posted": "2026-12-03 18:51:15",
-"close": "2026-12-11 10:00:00",
-"open": "2026-12-11 11:00:00",
+"posted": "2026-12-07 15:39:51",
+"close": "2026-12-15 10:00:00",
+"open": "2026-12-15 11:00:00",
 "method": "일반경쟁",
 "budget": "49280000",
 "kw": [],
@@ -3988,9 +3988,9 @@
 "세무법인/3724",
 "회계법인/1200"
 ],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878462&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878462&bidPbancOrd=001",
 "found": "2026-12-03 23:59",
-"changed": "",
+"changed": "2026-12-08 01:55",
 "status": "open"
 },
 "R26BK01878484": {
@@ -4174,6 +4174,141 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883852&bidPbancOrd=000",
 "found": "2026-12-07 14:11",
+"changed": "",
+"status": "open"
+},
+"R26BK01882295": {
+"no": "R26BK01882295",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 죽당천 비점오염저감사업(인공습지) 유지관리 용역",
+"org": "경기도 이천시",
+"dem": "경기도 이천시",
+"posted": "2026-12-07 14:56:23",
+"close": "2026-12-11 10:00:00",
+"open": "2026-12-11 11:00:00",
+"method": "수의계약",
+"budget": "64372000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882295&bidPbancOrd=000",
+"found": "2026-12-08 01:55",
+"changed": "",
+"status": "open"
+},
+"R26BK01882292": {
+"no": "R26BK01882292",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 중리천 비점오염저감사업(인공습지) 유지관리 용역",
+"org": "경기도 이천시",
+"dem": "경기도 이천시",
+"posted": "2026-12-07 14:57:47",
+"close": "2026-12-11 10:00:00",
+"open": "2026-12-11 11:00:00",
+"method": "수의계약",
+"budget": "59724000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882292&bidPbancOrd=000",
+"found": "2026-12-08 01:55",
+"changed": "",
+"status": "open"
+},
+"R26BK01885002": {
+"no": "R26BK01885002",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "[회계연도개시전] 27~28년 군 위성망(궤도, 주파수) 보호활동용역",
+"org": "국방부 국군재정관리단",
+"dem": "국방부 국군지휘통신사령부",
+"posted": "2026-12-07 15:51:15",
+"close": "2026-12-18 11:00:00",
+"open": "2026-12-22 11:00:00",
+"method": "일반경쟁",
+"budget": "840000720",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885002&bidPbancOrd=000",
+"found": "2026-12-08 01:55",
+"changed": "",
+"status": "open"
+},
+"R26BK01885186": {
+"no": "R26BK01885186",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "LMP 적용에 따른 비수도권 분산 자원의 재무 영향 및 완화 방안 정책 연구",
+"org": "한국지역난방공사",
+"dem": "한국지역난방공사",
+"posted": "2026-12-07 15:58:19",
+"close": "2026-12-08 12:00:00",
+"open": "2026-12-08 13:00:00",
+"method": "수의계약",
+"budget": "66000000",
+"kw": [
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885186&bidPbancOrd=000",
+"found": "2026-12-08 01:55",
+"changed": "",
+"status": "open"
+},
+"R26BK01885533": {
+"no": "R26BK01885533",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026년 택시 운송원가 산정 및 합리적인 운임 조정방안 연구용역",
+"org": "경기도청 북부청사",
+"dem": "경기도청 북부청사",
+"posted": "2026-12-07 17:28:03",
+"close": "2026-12-11 10:00:00",
+"open": "2026-12-11 11:00:00",
+"method": "수의계약",
+"budget": "49994000",
+"kw": [
+"원가",
+"운송원가"
+],
+"lic": [
+"원가계산용역기관(행안부 기준)/2609"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885533&bidPbancOrd=000",
+"found": "2026-12-08 01:55",
+"changed": "",
+"status": "open"
+},
+"R26BK01886032": {
+"no": "R26BK01886032",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "AI기반 감사업무시스템 재구축 감리 용역",
+"org": "한국지역난방공사",
+"dem": "한국지역난방공사",
+"posted": "2026-12-07 18:37:39",
+"close": "2026-12-15 14:00:00",
+"open": "2026-12-15 15:00:00",
+"method": "제한경쟁",
+"budget": "148500000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886032&bidPbancOrd=000",
+"found": "2026-12-08 01:55",
 "changed": "",
 "status": "open"
 }
