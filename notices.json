@@ -4311,5 +4311,51 @@
 "found": "2026-12-08 01:55",
 "changed": "",
 "status": "open"
+},
+"R26BK01886953": {
+"no": "R26BK01886953",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "교비회계 전자증빙 시스템",
+"org": "포항공과대학교",
+"dem": "포항공과대학교",
+"posted": "2026-12-08 10:55:33",
+"close": "",
+"open": "2026-12-24 11:00:00",
+"method": "일반경쟁",
+"budget": "160000000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886953&bidPbancOrd=000",
+"found": "2026-12-08 16:27",
+"changed": "",
+"status": "open"
+},
+"R26BK01887940": {
+"no": "R26BK01887940",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2026년 회계연도 결산감사 용역(재공고)",
+"org": "대구경북과학기술원",
+"dem": "대구경북과학기술원",
+"posted": "2026-12-08 13:36:42",
+"close": "2026-12-14 12:00:00",
+"open": "2026-12-14 13:00:00",
+"method": "제한경쟁",
+"budget": "33100000",
+"kw": [
+"회계"
+],
+"lic": [
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887940&bidPbancOrd=000",
+"found": "2026-12-08 16:27",
+"changed": "",
+"status": "open"
 }
 }
