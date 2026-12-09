@@ -116,28 +116,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01791767": {
-"no": "R26BK01791767",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "외국인유학생 정주지원 전문가 상담자문체계 구축 용역",
-"org": "신라대학교 산학협력단",
-"dem": "신라대학교 산학협력단",
-"posted": "2026-10-26 17:17:12",
-"close": "2026-11-09 14:00:00",
-"open": "2026-11-13 14:00:00",
-"method": "일반경쟁",
-"budget": "38000000",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01791767&bidPbancOrd=000",
-"found": "2026-10-27 10:08",
-"changed": "",
-"status": "open"
-},
 "R26BK01790170": {
 "no": "R26BK01790170",
 "ord": "001",
@@ -272,30 +250,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01796846": {
-"no": "R26BK01796846",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "한국뇌연구원 2026회계연도 회계교육(컨설팅) 및 결산 지원 용역",
-"org": "한국뇌연구원",
-"dem": "한국뇌연구원",
-"posted": "2026-10-28 15:52:57",
-"close": "2026-11-09 10:00:00",
-"open": "2026-11-09 11:00:00",
-"method": "제한경쟁",
-"budget": "55000000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01796846&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
 "R26BK01794832": {
 "no": "R26BK01794832",
 "ord": "001",
@@ -408,30 +362,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798618&bidPbancOrd=000",
 "found": "2026-10-29 14:46",
-"changed": "",
-"status": "open"
-},
-"R26BK01799230": {
-"no": "R26BK01799230",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "세무·회계 자문 용역",
-"org": "한국생산기술연구원",
-"dem": "한국생산기술연구원",
-"posted": "2026-10-29 15:23:38",
-"close": "2026-11-09 10:00:00",
-"open": "2026-11-09 11:00:00",
-"method": "제한경쟁",
-"budget": "10000000",
-"kw": [
-"회계",
-"세무",
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01799230&bidPbancOrd=000",
-"found": "2026-10-29 16:27",
 "changed": "",
 "status": "open"
 },
@@ -4399,6 +4329,28 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882227&bidPbancOrd=000",
 "found": "2026-12-09 08:27",
+"changed": "",
+"status": "open"
+},
+"R26BK01891059": {
+"no": "R26BK01891059",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 경기도교직원가평수덕원 청소 용역",
+"org": "경기도가평교육청 경기도교직원가평수덕원",
+"dem": "경기도가평교육청 경기도교직원가평수덕원",
+"posted": "2026-12-09 11:52:38",
+"close": "2026-12-16 10:00:00",
+"open": "2026-12-16 11:00:00",
+"method": "제한경쟁",
+"budget": "133692000",
+"kw": [
+"원가"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891059&bidPbancOrd=000",
+"found": "2026-12-09 15:30",
 "changed": "",
 "status": "open"
 }
