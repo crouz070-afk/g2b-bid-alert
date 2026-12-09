@@ -115,94 +115,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01797074": {
-"no": "R26BK01797074",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "국민연금기금 해외대체 모니터링 자문기관(Fund Administration) 선정",
-"org": "국민연금공단",
-"dem": "국민연금공단",
-"posted": "2026-10-28 16:40:35",
-"close": "",
-"open": "2026-11-09 23:59:00",
-"method": "제한경쟁",
-"budget": "0",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01797074&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
-"R26BK01795782": {
-"no": "R26BK01795782",
-"ord": "001",
-"kind": "취소공고",
-"biz": "용역",
-"title": "국민연금기금 해외대체 모니터링 자문기관(Fund Administration) 선정",
-"org": "국민연금공단",
-"dem": "국민연금공단",
-"posted": "2026-10-28 16:35:12",
-"close": "",
-"open": "2026-11-09 23:59:00",
-"method": "제한경쟁",
-"budget": "0",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01795782&bidPbancOrd=001",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "cancelled"
-},
-"R26BK01796998": {
-"no": "R26BK01796998",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "국민연금기금 해외대체 모니터링 자문기관(Database Service) 선정",
-"org": "국민연금공단",
-"dem": "국민연금공단",
-"posted": "2026-10-28 16:23:41",
-"close": "",
-"open": "2026-11-09 23:59:00",
-"method": "제한경쟁",
-"budget": "0",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01796998&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
-"R26BK01795536": {
-"no": "R26BK01795536",
-"ord": "001",
-"kind": "취소공고",
-"biz": "용역",
-"title": "국민연금기금 해외대체 모니터링 자문기관(Database Service) 선정",
-"org": "국민연금공단",
-"dem": "국민연금공단",
-"posted": "2026-10-28 16:15:03",
-"close": "",
-"open": "2026-11-09 23:59:00",
-"method": "제한경쟁",
-"budget": "0",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01795536&bidPbancOrd=001",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "cancelled"
-},
 "R26BK01796806": {
 "no": "R26BK01796806",
 "ord": "000",
@@ -4348,6 +4260,31 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01892708&bidPbancOrd=000",
 "found": "2026-12-09 17:33",
+"changed": "",
+"status": "open"
+},
+"R26BK01893270": {
+"no": "R26BK01893270",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2026 회계연도 연말정산 용역",
+"org": "국방과학연구소",
+"dem": "국방과학연구소",
+"posted": "2026-12-09 18:20:18",
+"close": "2026-12-16 10:00:00",
+"open": "2026-12-23 11:00:00",
+"method": "제한경쟁",
+"budget": "38200000",
+"kw": [
+"회계"
+],
+"lic": [
+"세무법인/3724",
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893270&bidPbancOrd=000",
+"found": "2026-12-10 08:40",
 "changed": "",
 "status": "open"
 }
