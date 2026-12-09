@@ -46,31 +46,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01760488": {
-"no": "R26BK01760488",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026-2027회계연도 회계자문 및 결산지원용역",
-"org": "인천국제공항공사",
-"dem": "인천국제공항공사",
-"posted": "2026-10-07 15:21:26",
-"close": "2026-11-09 16:00:00",
-"open": "2026-11-09 17:00:00",
-"method": "일반경쟁",
-"budget": "144034000",
-"kw": [
-"회계",
-"자문"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01760488&bidPbancOrd=000",
-"found": "2026-10-08 14:29",
-"changed": "",
-"status": "open"
-},
 "R26BK01778242": {
 "no": "R26BK01778242",
 "ord": "000",
@@ -4351,6 +4326,28 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891059&bidPbancOrd=000",
 "found": "2026-12-09 15:30",
+"changed": "",
+"status": "open"
+},
+"R26BK01892708": {
+"no": "R26BK01892708",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 생활도로 미세먼지 저감사업 폐기물 위탁처리 용역(단가계약)",
+"org": "경기도 남양주시",
+"dem": "경기도 남양주시",
+"posted": "2026-12-09 16:30:16",
+"close": "2026-12-15 12:00:00",
+"open": "2026-12-15 13:00:00",
+"method": "수의계약",
+"budget": "65560000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01892708&bidPbancOrd=000",
+"found": "2026-12-09 17:33",
 "changed": "",
 "status": "open"
 }
