@@ -115,28 +115,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01796806": {
-"no": "R26BK01796806",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "공기업하수도사업특별회계 재산관리시스템 유지관리 사업",
-"org": "서울특별시",
-"dem": "서울특별시",
-"posted": "2026-10-28 16:07:44",
-"close": "2026-11-10 16:00:00",
-"open": "2026-11-10 17:00:00",
-"method": "제한경쟁",
-"budget": "44641000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01796806&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
 "R26BK01794003": {
 "no": "R26BK01794003",
 "ord": "001",
@@ -273,28 +251,6 @@
 "회계법인/1200"
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01800436&bidPbancOrd=000",
-"found": "2026-10-30 16:30",
-"changed": "",
-"status": "open"
-},
-"R26BK01801851": {
-"no": "R26BK01801851",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "성남문화재단 그룹웨어 및 회계시스템 교체",
-"org": "재단법인 성남문화재단",
-"dem": "재단법인 성남문화재단",
-"posted": "2026-10-30 16:25:40",
-"close": "",
-"open": "2026-11-10 13:00:00",
-"method": "제한경쟁",
-"budget": "299293000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01801851&bidPbancOrd=000",
 "found": "2026-10-30 16:30",
 "changed": "",
 "status": "open"
@@ -3137,13 +3093,13 @@
 },
 "R26BK01868207": {
 "no": "R26BK01868207",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "취소공고",
 "biz": "용역",
 "title": "신용보증기금 기술평가 자문인력 용역계약",
 "org": "신용보증기금",
 "dem": "신용보증기금",
-"posted": "2026-12-01 10:39:06",
+"posted": "2026-12-10 17:57:20",
 "close": "",
 "open": "2026-12-17 14:00:00",
 "method": "일반경쟁",
@@ -3152,10 +3108,10 @@
 "자문"
 ],
 "lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868207&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868207&bidPbancOrd=001",
 "found": "2026-12-01 10:48",
 "changed": "",
-"status": "open"
+"status": "cancelled"
 },
 "R26BK01867910": {
 "no": "R26BK01867910",
@@ -4260,6 +4216,28 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894118&bidPbancOrd=000",
 "found": "2026-12-10 11:52",
+"changed": "",
+"status": "open"
+},
+"R26BK01895758": {
+"no": "R26BK01895758",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "남동해지사 어촌어항재생사업 회계검증 용역",
+"org": "한국어촌어항공단",
+"dem": "한국어촌어항공단",
+"posted": "2026-12-10 15:43:21",
+"close": "2026-12-10 16:30:00",
+"open": "2026-12-10 17:30:00",
+"method": "수의계약",
+"budget": "14880000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01895758&bidPbancOrd=000",
+"found": "2026-12-10 19:13",
 "changed": "",
 "status": "open"
 }
