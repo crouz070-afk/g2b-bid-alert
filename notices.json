@@ -137,28 +137,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01794832": {
-"no": "R26BK01794832",
-"ord": "001",
-"kind": "취소공고",
-"biz": "용역",
-"title": "부동산 가격자문 용역",
-"org": "중소벤처기업진흥공단",
-"dem": "중소벤처기업진흥공단",
-"posted": "2026-11-02 15:21:11",
-"close": "2026-11-10 10:00:00",
-"open": "2026-11-10 11:00:00",
-"method": "일반경쟁",
-"budget": "150800000",
-"kw": [
-"자문"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01794832&bidPbancOrd=001",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "cancelled"
-},
 "R26BK01794003": {
 "no": "R26BK01794003",
 "ord": "001",
@@ -274,31 +252,6 @@
 "found": "2026-10-30 11:17",
 "changed": "",
 "status": "open"
-},
-"R26BK01800258": {
-"no": "R26BK01800258",
-"ord": "001",
-"kind": "취소공고",
-"biz": "용역",
-"title": "2026회계연도 재무결산 위탁용역",
-"org": "법무부",
-"dem": "법무부",
-"posted": "2026-11-02 17:49:59",
-"close": "2026-11-10 10:00:00",
-"open": "2026-11-10 11:00:00",
-"method": "제한경쟁",
-"budget": "50000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01800258&bidPbancOrd=001",
-"found": "2026-10-30 16:30",
-"changed": "",
-"status": "cancelled"
 },
 "R26BK01800436": {
 "no": "R26BK01800436",
@@ -4285,6 +4238,28 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893270&bidPbancOrd=000",
 "found": "2026-12-10 08:40",
+"changed": "",
+"status": "open"
+},
+"R26BK01894118": {
+"no": "R26BK01894118",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "도곡삼호아파트 재건축정비사업 회계감사 용역",
+"org": "서울특별시 강남구",
+"dem": "서울특별시 강남구",
+"posted": "2026-12-10 10:31:42",
+"close": "2026-12-16 10:00:00",
+"open": "2026-12-16 11:00:00",
+"method": "수의계약",
+"budget": "13750000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894118&bidPbancOrd=000",
+"found": "2026-12-10 11:52",
 "changed": "",
 "status": "open"
 }
