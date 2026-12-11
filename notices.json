@@ -91,30 +91,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01790170": {
-"no": "R26BK01790170",
-"ord": "001",
-"kind": "변경공고",
-"biz": "용역",
-"title": "2026~2027회계연도 서울대학교 산학협력단 결산 지원 용역",
-"org": "서울대학교산학협력단",
-"dem": "서울대학교산학협력단",
-"posted": "2026-10-28 10:27:51",
-"close": "2026-11-11 10:00:00",
-"open": "2026-11-11 11:00:00",
-"method": "일반경쟁",
-"budget": "130000000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01790170&bidPbancOrd=001",
-"found": "2026-10-27 10:08",
-"changed": "",
-"status": "open"
-},
 "R26BK01794003": {
 "no": "R26BK01794003",
 "ord": "001",
@@ -391,30 +367,6 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805078&bidPbancOrd=000",
 "found": "2026-11-02 18:40",
-"changed": "",
-"status": "open"
-},
-"R26BK01806262": {
-"no": "R26BK01806262",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년도 귀속 연말정산 위탁운영 용역",
-"org": "인천공항시설관리 주식회사",
-"dem": "인천공항시설관리 주식회사",
-"posted": "2026-11-03 11:19:38",
-"close": "2026-11-11 10:00:00",
-"open": "2026-11-11 11:00:00",
-"method": "제한경쟁",
-"budget": "62970600",
-"kw": [],
-"lic": [
-"공인회계사사무소/3601",
-"세무법인/3724",
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806262&bidPbancOrd=000",
-"found": "2026-11-03 11:24",
 "changed": "",
 "status": "open"
 },
@@ -3971,25 +3923,25 @@
 },
 "R26BK01885186": {
 "no": "R26BK01885186",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "취소공고",
 "biz": "용역",
 "title": "LMP 적용에 따른 비수도권 분산 자원의 재무 영향 및 완화 방안 정책 연구",
 "org": "한국지역난방공사",
 "dem": "한국지역난방공사",
-"posted": "2026-12-07 15:58:19",
+"posted": "2026-12-11 13:32:14",
 "close": "2026-12-08 12:00:00",
-"open": "2026-12-08 13:00:00",
+"open": "2026-12-14 13:00:00",
 "method": "수의계약",
 "budget": "66000000",
 "kw": [
 "재무"
 ],
 "lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885186&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885186&bidPbancOrd=001",
 "found": "2026-12-08 01:55",
 "changed": "",
-"status": "open"
+"status": "cancelled"
 },
 "R26BK01885533": {
 "no": "R26BK01885533",
@@ -4238,6 +4190,120 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01895758&bidPbancOrd=000",
 "found": "2026-12-10 19:13",
+"changed": "",
+"status": "open"
+},
+"R26BK01897858": {
+"no": "R26BK01897858",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "2026 회계연도 재무결산 자문용역",
+"org": "산업통상부",
+"dem": "산업통상부",
+"posted": "2026-12-11 10:45:11",
+"close": "2026-12-22 10:00:00",
+"open": "2026-12-22 11:00:00",
+"method": "제한경쟁",
+"budget": "50000000",
+"kw": [
+"회계",
+"재무",
+"자문"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897858&bidPbancOrd=000",
+"found": "2026-12-11 14:45",
+"changed": "",
+"status": "open"
+},
+"R26BK01898152": {
+"no": "R26BK01898152",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "경기도의료원 2026 회계연도 회계감사용역 소액수의 견적 재공고",
+"org": "경기도의료원",
+"dem": "경기도의료원",
+"posted": "2026-12-11 12:24:23",
+"close": "2026-12-17 10:00:00",
+"open": "2026-12-17 11:00:00",
+"method": "제한경쟁",
+"budget": "50000000",
+"kw": [
+"회계"
+],
+"lic": [
+"회계법인/1200"
+],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898152&bidPbancOrd=000",
+"found": "2026-12-11 14:45",
+"changed": "",
+"status": "open"
+},
+"R26BK01898212": {
+"no": "R26BK01898212",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "[긴급-경쟁입찰] 남동발전 재무자재분야 유지관리분야 위탁 용역",
+"org": "한전KDN(주)",
+"dem": "한전KDN(주)",
+"posted": "2026-12-11 13:07:50",
+"close": "2026-12-22 11:00:00",
+"open": "2026-12-22 12:00:00",
+"method": "제한경쟁",
+"budget": "1591429400",
+"kw": [
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898212&bidPbancOrd=000",
+"found": "2026-12-11 14:45",
+"changed": "",
+"status": "open"
+},
+"R26BK01898362": {
+"no": "R26BK01898362",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "LMP 적용에 따른 비수도권 분산 자원의 재무 영향 및 완화 방안 정책 연구",
+"org": "한국지역난방공사",
+"dem": "한국지역난방공사",
+"posted": "2026-12-11 13:40:32",
+"close": "2026-12-11 18:00:00",
+"open": "2026-12-14 09:00:00",
+"method": "수의계약",
+"budget": "66000000",
+"kw": [
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898362&bidPbancOrd=000",
+"found": "2026-12-11 14:45",
+"changed": "",
+"status": "open"
+},
+"R26BK01898626": {
+"no": "R26BK01898626",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 감사의 정원 전시해설 및 안내 용역",
+"org": "서울특별시",
+"dem": "서울특별시",
+"posted": "2026-12-11 14:36:18",
+"close": "2026-12-17 12:00:00",
+"open": "2026-12-17 13:20:00",
+"method": "제한경쟁",
+"budget": "183000000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898626&bidPbancOrd=000",
+"found": "2026-12-11 14:45",
 "changed": "",
 "status": "open"
 }
