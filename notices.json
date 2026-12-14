@@ -4096,5 +4096,27 @@
 "found": "2026-12-11 20:26",
 "changed": "",
 "status": "open"
+},
+"R26BK01901426": {
+"no": "R26BK01901426",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "한국상하수도협회 그룹웨어 및 회계시스템 교체",
+"org": "한국상하수도협회",
+"dem": "한국상하수도협회",
+"posted": "2026-12-14 11:09:05",
+"close": "2026-12-28 10:00:00",
+"open": "2026-12-28 11:00:00",
+"method": "제한경쟁",
+"budget": "200000000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901426&bidPbancOrd=000",
+"found": "2026-12-14 12:42",
+"changed": "",
+"status": "open"
 }
 }
