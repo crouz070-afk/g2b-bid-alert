@@ -161,52 +161,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01805906": {
-"no": "R26BK01805906",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "온라인도매시장 거점물류센터 시범사업 성과평가 체계 마련 및 적정 물류비 원가산정 연구용역",
-"org": "한국농수산식품유통공사 유통본부 농수산물온라인도매시장사업처",
-"dem": "한국농수산식품유통공사 유통본부 농수산물온라인도매시장사업처",
-"posted": "2026-11-03 11:31:59",
-"close": "2026-11-16 10:00:00",
-"open": "2026-11-16 11:00:00",
-"method": "제한경쟁",
-"budget": "65000000",
-"kw": [
-"원가"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805906&bidPbancOrd=000",
-"found": "2026-11-03 12:14",
-"changed": "",
-"status": "open"
-},
-"R26BK01806392": {
-"no": "R26BK01806392",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 취업형(현장실습 훈련, 취업지원)사업 회계관리 지원사업",
-"org": "한국노인인력개발원",
-"dem": "한국노인인력개발원",
-"posted": "2026-11-03 13:21:41",
-"close": "2026-11-16 11:00:00",
-"open": "2026-11-16 12:00:00",
-"method": "제한경쟁",
-"budget": "110000000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806392&bidPbancOrd=000",
-"found": "2026-11-03 13:51",
-"changed": "",
-"status": "open"
-},
 "R26BK01806667": {
 "no": "R26BK01806667",
 "ord": "000",
@@ -251,31 +205,6 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806472&bidPbancOrd=000",
 "found": "2026-11-03 14:37",
-"changed": "",
-"status": "open"
-},
-"R26BK01807157": {
-"no": "R26BK01807157",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 재무결산 자문용역",
-"org": "중앙선거관리위원회",
-"dem": "중앙선거관리위원회",
-"posted": "2026-11-03 16:03:03",
-"close": "2026-11-16 10:00:00",
-"open": "2026-11-16 11:00:00",
-"method": "제한경쟁",
-"budget": "22000000",
-"kw": [
-"재무",
-"자문"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807157&bidPbancOrd=000",
-"found": "2026-11-03 16:45",
 "changed": "",
 "status": "open"
 },
@@ -445,31 +374,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01794854": {
-"no": "R26BK01794854",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "경찰청 2026 회계연도 재무결산 위탁용역",
-"org": "경찰청",
-"dem": "경찰청",
-"posted": "2026-11-05 12:35:03",
-"close": "2026-11-16 10:00:00",
-"open": "2026-11-16 11:00:00",
-"method": "제한경쟁",
-"budget": "50000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01794854&bidPbancOrd=000",
-"found": "2026-11-05 13:24",
-"changed": "",
-"status": "open"
-},
 "R26BK01810328": {
 "no": "R26BK01810328",
 "ord": "000",
@@ -513,28 +417,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808531&bidPbancOrd=000",
 "found": "2026-11-05 15:22",
-"changed": "",
-"status": "open"
-},
-"R26BK01813256": {
-"no": "R26BK01813256",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "항만공사 통합 로드맵 수립 및 법 제도 정비 방안 연구",
-"org": "해양수산부",
-"dem": "해양수산부",
-"posted": "2026-11-05 16:37:56",
-"close": "2026-11-16 10:00:00",
-"open": "2026-11-16 11:00:00",
-"method": "일반경쟁",
-"budget": "400000000",
-"kw": [],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813256&bidPbancOrd=000",
-"found": "2026-11-05 16:43",
 "changed": "",
 "status": "open"
 },
