@@ -656,28 +656,6 @@
 "changed": "2026-12-01 19:28",
 "status": "open"
 },
-"R26BK01815148": {
-"no": "R26BK01815148",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년 충남창조경제혁신센터 사업비 외부회계감사 용역 계약",
-"org": "충남창조경제혁신센터",
-"dem": "충남창조경제혁신센터",
-"posted": "2026-11-11 15:09:02",
-"close": "2026-11-16 15:00:00",
-"open": "2026-11-16 16:00:00",
-"method": "수의계약",
-"budget": "7700000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815148&bidPbancOrd=000",
-"found": "2026-11-11 15:58",
-"changed": "",
-"status": "open"
-},
 "R26BK01823981": {
 "no": "R26BK01823981",
 "ord": "001",
@@ -1111,28 +1089,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833489&bidPbancOrd=000",
-"found": "2026-11-16 18:40",
-"changed": "",
-"status": "open"
-},
-"R26BK01833673": {
-"no": "R26BK01833673",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "고창군 상포권역 어촌뉴딜사업 시설공사(차도교 조성) 설계변경 원가검토 용역",
-"org": "한국어촌어항공단",
-"dem": "한국어촌어항공단",
-"posted": "2026-11-16 16:56:56",
-"close": "2026-11-16 17:30:00",
-"open": "2026-11-16 18:30:00",
-"method": "수의계약",
-"budget": "2200000",
-"kw": [
-"원가"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833673&bidPbancOrd=000",
 "found": "2026-11-16 18:40",
 "changed": "",
 "status": "open"
@@ -4290,6 +4246,94 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908837&bidPbancOrd=000",
 "found": "2026-12-16 14:51",
+"changed": "",
+"status": "open"
+},
+"R26BK01909565": {
+"no": "R26BK01909565",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "[수의시담] 남동발전 패키지SW(내부회계) 유지관리",
+"org": "한전KDN(주)",
+"dem": "한전KDN(주)",
+"posted": "2026-12-16 16:38:11",
+"close": "2026-12-17 14:00:00",
+"open": "2026-12-17 15:00:00",
+"method": "수의계약",
+"budget": "10333400",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909565&bidPbancOrd=000",
+"found": "2026-12-17 05:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01909902": {
+"no": "R26BK01909902",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 영지설화공원 청소 및 환경관리 용역(회계연도 개시 전)",
+"org": "경상북도 경주시",
+"dem": "경상북도 경주시",
+"posted": "2026-12-16 18:04:19",
+"close": "2026-12-22 12:00:00",
+"open": "2026-12-22 13:00:00",
+"method": "수의계약",
+"budget": "25000000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909902&bidPbancOrd=000",
+"found": "2026-12-17 05:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01909923": {
+"no": "R26BK01909923",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 도시공원 화장실 청소용역(회계연도 개시 전)",
+"org": "경상북도 경주시",
+"dem": "경상북도 경주시",
+"posted": "2026-12-16 18:05:14",
+"close": "2026-12-22 12:00:00",
+"open": "2026-12-22 13:00:00",
+"method": "수의계약",
+"budget": "104860000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909923&bidPbancOrd=000",
+"found": "2026-12-17 05:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01909941": {
+"no": "R26BK01909941",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 도시공원 환경정비 용역(회계연도 개시 전)",
+"org": "경상북도 경주시",
+"dem": "경상북도 경주시",
+"posted": "2026-12-16 18:06:14",
+"close": "2026-12-22 12:00:00",
+"open": "2026-12-22 13:00:00",
+"method": "수의계약",
+"budget": "95730000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909941&bidPbancOrd=000",
+"found": "2026-12-17 05:58",
 "changed": "",
 "status": "open"
 }
