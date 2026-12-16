@@ -4070,24 +4070,24 @@
 },
 "R26BK01905218": {
 "no": "R26BK01905218",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "변경공고",
 "biz": "용역",
 "title": "세이브더칠드런 재무관리시스템 CMS 고도화",
 "org": "사회복지법인 세이브더칠드런코리아",
 "dem": "사회복지법인 세이브더칠드런코리아",
-"posted": "2026-12-15 13:35:06",
-"close": "2026-12-16 12:00:00",
-"open": "2026-12-16 13:00:00",
+"posted": "2026-12-16 13:30:23",
+"close": "2026-12-16 18:00:00",
+"open": "2026-12-16 19:00:00",
 "method": "수의계약",
 "budget": "31680000",
 "kw": [
 "재무"
 ],
 "lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905218&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905218&bidPbancOrd=001",
 "found": "2026-12-15 17:53",
-"changed": "",
+"changed": "2026-12-16 14:51",
 "status": "open"
 },
 "R26BK01905534": {
@@ -4246,6 +4246,50 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01907022&bidPbancOrd=000",
 "found": "2026-12-16 00:56",
+"changed": "",
+"status": "open"
+},
+"R26BK01907192": {
+"no": "R26BK01907192",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 통합공시 재무항목 검토용역",
+"org": "한국공항공사",
+"dem": "한국공항공사",
+"posted": "2026-12-16 13:14:37",
+"close": "2026-12-16 14:30:00",
+"open": "2026-12-16 15:30:00",
+"method": "수의계약",
+"budget": "22000000",
+"kw": [
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01907192&bidPbancOrd=000",
+"found": "2026-12-16 14:51",
+"changed": "",
+"status": "open"
+},
+"R26BK01908837": {
+"no": "R26BK01908837",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "우즈베키스탄 바이오매스 열병합발전사업 추가검증 및 사업제안서 작성 자문용역",
+"org": "한국지역난방공사",
+"dem": "한국지역난방공사",
+"posted": "2026-12-16 14:36:44",
+"close": "2026-12-28 10:00:00",
+"open": "2027-01-04 11:00:00",
+"method": "제한경쟁",
+"budget": "219670000",
+"kw": [
+"자문"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908837&bidPbancOrd=000",
+"found": "2026-12-16 14:51",
 "changed": "",
 "status": "open"
 }
