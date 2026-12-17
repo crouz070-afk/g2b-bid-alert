@@ -117,28 +117,6 @@
 "changed": "",
 "status": "cancelled"
 },
-"R26BK01793148": {
-"no": "R26BK01793148",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "(회계연도 개시 전)2027년 거제시 공공하수처리시설 수질원격감시시스템(TMS) 유지관리대행 용역",
-"org": "경상남도 거제시",
-"dem": "경상남도 거제시",
-"posted": "2026-10-27 11:13:10",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "제한경쟁",
-"budget": "496367000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01793148&bidPbancOrd=000",
-"found": "2026-10-28 18:27",
-"changed": "",
-"status": "open"
-},
 "R26BK01798618": {
 "no": "R26BK01798618",
 "ord": "000",
@@ -161,53 +139,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01806667": {
-"no": "R26BK01806667",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "LMP 적용에 따른 비수도권 분산 자원의 재무 영향 및 완화 방안 정책 연구",
-"org": "한국지역난방공사",
-"dem": "한국지역난방공사",
-"posted": "2026-11-03 13:43:00",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-24 11:00:00",
-"method": "제한경쟁",
-"budget": "66000000",
-"kw": [
-"재무"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806667&bidPbancOrd=000",
-"found": "2026-11-03 13:51",
-"changed": "",
-"status": "open"
-},
-"R26BK01806472": {
-"no": "R26BK01806472",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "2026회계연도 국가회계 재무결산 연구용역",
-"org": "조달청 대구지방조달청",
-"dem": "과학기술정보통신부 우정사업본부 우정사업조달센터",
-"posted": "2026-11-03 13:58:55",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "제한경쟁",
-"budget": "166564000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806472&bidPbancOrd=000",
-"found": "2026-11-03 14:37",
-"changed": "",
-"status": "open"
-},
 "R26BK01808010": {
 "no": "R26BK01808010",
 "ord": "000",
@@ -227,31 +158,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808010&bidPbancOrd=000",
 "found": "2026-11-04 10:35",
-"changed": "",
-"status": "open"
-},
-"R26BK01809329": {
-"no": "R26BK01809329",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026회계연도 재무결산 지원",
-"org": "국토교통부",
-"dem": "국토교통부",
-"posted": "2026-11-04 13:22:54",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "제한경쟁",
-"budget": "100000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809329&bidPbancOrd=000",
-"found": "2026-11-04 13:49",
 "changed": "",
 "status": "open"
 },
@@ -280,31 +186,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01806684": {
-"no": "R26BK01806684",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "한국과학기술기획평가원 2026~2028 회계연도 결산감사",
-"org": "조달청 충북지방조달청",
-"dem": "한국과학기술기획평가원",
-"posted": "2026-11-04 13:38:18",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "제한경쟁",
-"budget": "111146000",
-"kw": [
-"회계",
-"감사"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806684&bidPbancOrd=000",
-"found": "2026-11-04 13:49",
-"changed": "",
-"status": "open"
-},
 "R26BK01810436": {
 "no": "R26BK01810436",
 "ord": "000",
@@ -323,31 +204,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01810436&bidPbancOrd=000",
-"found": "2026-11-04 17:43",
-"changed": "",
-"status": "open"
-},
-"R26BK01806643": {
-"no": "R26BK01806643",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 재무결산 지원 및 회계처리 모니터링",
-"org": "산림청",
-"dem": "산림청",
-"posted": "2026-11-04 17:20:28",
-"close": "2026-11-17 11:00:00",
-"open": "2026-11-17 12:00:00",
-"method": "제한경쟁",
-"budget": "40000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01806643&bidPbancOrd=000",
 "found": "2026-11-04 17:43",
 "changed": "",
 "status": "open"
@@ -417,31 +273,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808531&bidPbancOrd=000",
 "found": "2026-11-05 15:22",
-"changed": "",
-"status": "open"
-},
-"R26BK01808487": {
-"no": "R26BK01808487",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026회계연도 재무결산 위탁용역",
-"org": "중소벤처기업부",
-"dem": "중소벤처기업부",
-"posted": "2026-11-06 09:04:16",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "제한경쟁",
-"budget": "45000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808487&bidPbancOrd=000",
-"found": "2026-11-06 09:10",
 "changed": "",
 "status": "open"
 },
@@ -677,30 +508,6 @@
 "found": "2026-11-11 15:58",
 "changed": "",
 "status": "cancelled"
-},
-"R26BK01824290": {
-"no": "R26BK01824290",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "문화체육본부 시립체육시설 2027년 광고사용료 원가조사 용역",
-"org": "서울시설공단",
-"dem": "서울시설공단",
-"posted": "2026-11-11 16:24:42",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "수의계약",
-"budget": "9900000",
-"kw": [
-"원가"
-],
-"lic": [
-"원가계산용역기관(행안부 기준)/2609"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01824290&bidPbancOrd=000",
-"found": "2026-11-11 17:12",
-"changed": "",
-"status": "open"
 },
 "R26BK01825397": {
 "no": "R26BK01825397",
@@ -1089,28 +896,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833489&bidPbancOrd=000",
-"found": "2026-11-16 18:40",
-"changed": "",
-"status": "open"
-},
-"R26BK01834026": {
-"no": "R26BK01834026",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026 회계연도 회계교육(컨설팅) 및 결산 지원 용역",
-"org": "한국뇌연구원",
-"dem": "한국뇌연구원",
-"posted": "2026-11-16 17:54:36",
-"close": "2026-11-17 10:00:00",
-"open": "2026-11-17 11:00:00",
-"method": "수의계약",
-"budget": "55000000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01834026&bidPbancOrd=000",
 "found": "2026-11-16 18:40",
 "changed": "",
 "status": "open"
@@ -4334,6 +4119,50 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909941&bidPbancOrd=000",
 "found": "2026-12-17 05:58",
+"changed": "",
+"status": "open"
+},
+"R26BK01910777": {
+"no": "R26BK01910777",
+"ord": "000",
+"kind": "재공고",
+"biz": "용역",
+"title": "27년도 기업 재무데이터 구매",
+"org": "한국산업기술기획평가원",
+"dem": "한국산업기술기획평가원",
+"posted": "2026-12-17 10:09:14",
+"close": "2026-12-17 14:00:00",
+"open": "2026-12-17 15:00:00",
+"method": "수의계약",
+"budget": "161000000",
+"kw": [
+"재무"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910777&bidPbancOrd=000",
+"found": "2026-12-17 11:06",
+"changed": "",
+"status": "open"
+},
+"R26BK01905563": {
+"no": "R26BK01905563",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "[PQ후 가격입찰] 부전천 비점오염 저감사업 건설사업관리용역",
+"org": "부산광역시 부산진구",
+"dem": "부산광역시 부산진구",
+"posted": "2026-12-17 10:01:12",
+"close": "2026-12-23 12:00:00",
+"open": "2026-12-23 13:00:00",
+"method": "일반경쟁",
+"budget": "2600000000",
+"kw": [
+"감사"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905563&bidPbancOrd=000",
+"found": "2026-12-17 11:06",
 "changed": "",
 "status": "open"
 }
