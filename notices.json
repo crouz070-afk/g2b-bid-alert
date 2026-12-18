@@ -21,31 +21,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01753641": {
-"no": "R26BK01753641",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "(장기계속) 2027-2028년 글로벌인재사업 회계 정산 검토 용역",
-"org": "한국국제협력단",
-"dem": "한국국제협력단",
-"posted": "2026-10-08 13:21:59",
-"close": "2026-11-18 15:00:00",
-"open": "2026-11-18 16:00:00",
-"method": "일반경쟁",
-"budget": "317000000",
-"kw": [
-"회계"
-],
-"lic": [
-"공인회계사사무소/3601",
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01753641&bidPbancOrd=000",
-"found": "2026-10-08 14:29",
-"changed": "",
-"status": "open"
-},
 "R26BK01778242": {
 "no": "R26BK01778242",
 "ord": "000",
@@ -4249,6 +4224,28 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913797&bidPbancOrd=000",
 "found": "2026-12-18 12:11",
+"changed": "",
+"status": "open"
+},
+"R26BK01900595": {
+"no": "R26BK01900595",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2027년 부안군 홈페이지 시스템 통합 유지보수 용역[회계연도 시작 전 계약]",
+"org": "전북특별자치도 부안군",
+"dem": "전북특별자치도 부안군",
+"posted": "2026-12-18 17:04:17",
+"close": "2026-12-24 11:00:00",
+"open": "2026-12-24 12:00:00",
+"method": "수의계약",
+"budget": "59086000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900595&bidPbancOrd=000",
+"found": "2026-12-18 18:29",
 "changed": "",
 "status": "open"
 }
