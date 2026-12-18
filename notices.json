@@ -276,30 +276,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01815710": {
-"no": "R26BK01815710",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "2027년 배분사업 회계평가 수행업체 선정요청",
-"org": "사회복지법인 사회복지공동모금회",
-"dem": "사회복지법인 사회복지공동모금회",
-"posted": "2026-11-06 17:40:30",
-"close": "2026-11-18 12:00:00",
-"open": "2026-11-27 13:00:00",
-"method": "일반경쟁",
-"budget": "256238000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815710&bidPbancOrd=000",
-"found": "2026-11-06 18:28",
-"changed": "",
-"status": "open"
-},
 "R26BK01816769": {
 "no": "R26BK01816769",
 "ord": "000",
@@ -600,28 +576,6 @@
 ],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01827648&bidPbancOrd=000",
 "found": "2026-11-12 17:43",
-"changed": "",
-"status": "open"
-},
-"R26BK01827965": {
-"no": "R26BK01827965",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "안동시 비지정유산 보존ㆍ활용체계 개선방안 및 가치평가 연구용역",
-"org": "경상북도 안동시",
-"dem": "경상북도 안동시",
-"posted": "2026-11-12 18:28:36",
-"close": "2026-11-18 12:00:00",
-"open": "2026-11-18 14:00:00",
-"method": "수의계약",
-"budget": "49860000",
-"kw": [
-"가치평가"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01827965&bidPbancOrd=000",
-"found": "2026-11-12 18:37",
 "changed": "",
 "status": "open"
 },
@@ -4273,6 +4227,28 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911081&bidPbancOrd=000",
 "found": "2026-12-17 19:38",
+"changed": "",
+"status": "open"
+},
+"R26BK01913797": {
+"no": "R26BK01913797",
+"ord": "000",
+"kind": "등록공고",
+"biz": "용역",
+"title": "2026년 수산물 자조금 지원사업 회계검증",
+"org": "한국어촌어항공단",
+"dem": "한국어촌어항공단",
+"posted": "2026-12-18 10:59:04",
+"close": "2026-12-18 15:00:00",
+"open": "2026-12-18 16:00:00",
+"method": "수의계약",
+"budget": "22000000",
+"kw": [
+"회계"
+],
+"lic": [],
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913797&bidPbancOrd=000",
+"found": "2026-12-18 12:11",
 "changed": "",
 "status": "open"
 }
