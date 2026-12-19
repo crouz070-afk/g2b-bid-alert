@@ -136,31 +136,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01808845": {
-"no": "R26BK01808845",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026회계연도 재무결산 위탁용역",
-"org": "농촌진흥청",
-"dem": "농촌진흥청",
-"posted": "2026-11-04 13:24:15",
-"close": "2026-11-19 10:00:00",
-"open": "2026-11-19 14:00:00",
-"method": "제한경쟁",
-"budget": "33000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808845&bidPbancOrd=000",
-"found": "2026-11-04 13:49",
-"changed": "",
-"status": "open"
-},
 "R26BK01810436": {
 "no": "R26BK01810436",
 "ord": "000",
@@ -595,29 +570,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829557&bidPbancOrd=000",
 "found": "2026-11-13 16:12",
-"changed": "",
-"status": "open"
-},
-"R26BK01829783": {
-"no": "R26BK01829783",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 시내버스 표준운송원가 정산시스템 유지보수 용역",
-"org": "대구광역시",
-"dem": "대구광역시",
-"posted": "2026-11-13 17:26:16",
-"close": "2026-11-19 10:00:00",
-"open": "2026-11-19 11:00:00",
-"method": "수의계약",
-"budget": "49961000",
-"kw": [
-"원가",
-"운송원가"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829783&bidPbancOrd=000",
-"found": "2026-11-13 18:21",
 "changed": "",
 "status": "open"
 },
