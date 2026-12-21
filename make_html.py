@@ -30,10 +30,12 @@ def _iso(s):
 
 
 def _rows(active):
-    from g2b_scan import due_of
+    from g2b_scan import due_of, award_of
     rows = []
     for n in sorted(active, key=lambda n: n.get("posted") or n["found"], reverse=True):
-        rows.append({"t": n["title"], "o": n["org"], "d": n["dem"] if n["dem"] != n["org"] else "",
+        aw = award_of(n)
+        rows.append({"a": aw[1] if aw else "", "ad": aw[2] if aw else "",
+                     "t": n["title"], "o": n["org"], "d": n["dem"] if n["dem"] != n["org"] else "",
                      "b": n["biz"], "p": _iso(n.get("posted")) or _iso(n["found"]),
                      "due": due_of(n).strftime("%Y-%m-%dT%H:%M"),
                      "dk": "마감" if n.get("close") else ("개찰" if n.get("open") else "기한"),
@@ -91,6 +93,8 @@ input[type=search]{width:100%;padding:10px 12px;border:1px solid var(--line);bor
 .bd.new{background:var(--newbg);color:var(--new)}
 .bd.hot{background:var(--hotbg);color:var(--hot)}
 .bd.chg{background:var(--chgbg);color:var(--chg)}
+.bd.prop{background:#e7f5ff;color:#1864ab}.bd.price{background:#ebfbee;color:#2b8a3e}
+@media (prefers-color-scheme:dark){.bd.prop{background:#1c2b3a;color:#74c0fc}.bd.price{background:#1d2e22;color:#8ce99a}}
 .due{font-weight:700;color:var(--ink)}
 .due.hot{color:var(--hot)}
 .empty{color:var(--sub);text-align:center;padding:40px 0}
@@ -155,6 +159,8 @@ function draw() {
     const b = [];
     if (r.isNew) b.push('<span class="bd new">NEW</span>');
     if (r.isChg) b.push('<span class="bd chg">정정</span>');
+    if (r.a) b.push('<span class="bd ' + (/제안|2단계/.test(r.a) ? "prop" : /적격|최저/.test(r.a) ? "price" : "")
+      + '" title="' + esc(r.ad) + '">' + esc(r.a) + (r.ad ? " · " + esc(r.ad) : "") + "</span>");
     b.push('<span class="bd">' + esc(r.b) + "</span>");
     r.l.forEach(x => b.push('<span class="bd">' + esc(x) + "</span>"));
     if (!r.l.length) r.k.forEach(x => b.push('<span class="bd">' + esc(x) + "</span>"));

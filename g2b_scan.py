@@ -182,8 +182,39 @@ def load_json(path, default):
     return default
 
 
+def award_fields(it):
+    """낙찰방법(제안·적격심사·최저가·수의 구분)과 기술:가격 배점, 낙찰하한율."""
+    return {"award": it.get("sucsfbidMthdNm", "") or "", "tech": it.get("techAbltEvlRt", "") or "",
+            "pr": it.get("bidPrceEvlRt", "") or "", "lw": it.get("sucsfbidLwltRate", "") or ""}
+
+
+def award_of(n):
+    """(아이콘, 짧은 이름, 세부) — 낙찰방법을 아직 모르면 None.
+    협상에의한계약 = 제안서 평가(기술:가격 배점), 적격심사 = 가격 투찰 후 적격심사(낙찰하한율),
+    제한적최저가 = 하한율 이상 최저가, 규격가격동시·2단계 = 제안서(규격) 적격자 중 가격."""
+    if "award" not in n:
+        return None
+    a = re.sub(r"\s+", "", (n.get("award") or "").split("-")[0])
+    lw = ("낙찰하한 %s%%" % n["lw"]) if n.get("lw") else ""
+    if "협상" in a:
+        return "📝", "제안입찰", ("기술 %s : 가격 %s" % (n["tech"], n["pr"])) if n.get("tech") else "협상에 의한 계약"
+    if "규격가격" in a:
+        return "📝", "제안+최저가", "제안서 적격자 중 최저가"
+    if "제안" in a:                    # '제안서평가' 등(기타 공고에서 보임)
+        return "📝", "제안입찰", ("기술 %s : 가격 %s" % (n["tech"], n["pr"])) if n.get("tech") else "제안서 평가"
+    if "2단계" in a:
+        return "📝", "2단계 경쟁", "규격 평가 후 가격 입찰"
+    if "적격심사" in a:
+        return "💲", "적격심사", lw
+    if "최저가" in a:
+        return "💲", "최저가", lw
+    if "수의" in a:
+        return "🤝", "수의계약", ""
+    return "•", (a or "낙찰방법 미기재"), ""
+
+
 def to_notice(it, suf, kw, lic, found):
-    return {"no": it.get("bidNtceNo", ""), "ord": it.get("bidNtceOrd", "") or "000",
+    return dict({"no": it.get("bidNtceNo", ""), "ord": it.get("bidNtceOrd", "") or "000",
             "kind": it.get("ntceKindNm", ""), "biz": OPS[suf],
             "title": re.sub(r"\s+", " ", it.get("bidNtceNm", "") or "").strip(),
             "org": it.get("ntceInsttNm", ""), "dem": it.get("dminsttNm", ""),
@@ -191,7 +222,21 @@ def to_notice(it, suf, kw, lic, found):
             "open": it.get("opengDt", ""), "method": it.get("cntrctCnclsMthdNm", ""),
             "budget": it.get("asignBdgtAmt", "") or it.get("presmptPrce", ""),
             "kw": kw, "lic": lic, "url": it.get("bidNtceDtlUrl", ""),
-            "found": found, "changed": "", "status": "open"}
+            "found": found, "changed": "", "status": "open"}, **award_fields(it))
+
+
+def backfill_award(db, now, limit):
+    """낙찰방법 기능 이전에 저장된 진행 중 공고를 공고번호로 다시 받아 채운다(호출 수 반환)."""
+    calls = 0
+    for n in [n for n in db.values() if "award" not in n and is_active(n, now) and relevant(n)][:limit]:
+        try:
+            it = fetch_by_no(SUF[n["biz"]], n["no"])
+        except (RuntimeError, KeyError) as e:
+            print("[warn] 낙찰방법 보강 실패 %s: %s" % (n["no"], e), file=sys.stderr)
+            break
+        calls += 1
+        n.update(award_fields(it) if it else {"award": "", "tech": "", "pr": "", "lw": ""})
+    return calls
 
 
 # ---------------------------------------------------------------- 카톡 문안
@@ -220,20 +265,26 @@ def org_of(n):
 
 
 def msg_one(n, now, head="🔔"):
-    """공고 1건 = 카톡 1통. 버튼: [공고 열기](나라장터 직결) [전체 목록]."""
+    """공고 1건 = 카톡 1통. 첫 줄 = 업무 종류 · 입찰 방식(제안/적격심사/최저가/수의).
+    버튼: [공고 열기](나라장터 직결) [전체 목록]."""
     _, why = tier_of(n)
+    aw = award_of(n)
+    first = "%s %s · %s" % (head, why, ("%s %s" % aw[:2]) if aw else "새 공고")
     meta = " · ".join(x for x in (won(n.get("budget")), n.get("method")) if x)
-    lines = ["%s %s · 새 공고" % (head, why), "", short(n["title"], 80), "",
-             "🏛 " + short(org_of(n), 40)]
+    lines = [first, "", short(n["title"], 80), "", "🏛 " + short(org_of(n), 40)]
     if meta:
         lines.append("💰 " + meta)
+    if aw and aw[2]:
+        lines.append("📊 " + aw[2])
     lines.append(due_line(n, now))
     return "\n".join(lines)
 
 
 def item_of(n, now):
-    """목록형 카톡 한 줄: 제목 / '기관 · 마감 D-n'."""
-    tail = " · ".join(x for x in (short(n["org"], 14), dday(n, now) or "마감일 공고문") if x)
+    """목록형 카톡 한 줄: 제목 / '기관 · 제안입찰 · 마감 D-n'."""
+    aw = award_of(n)
+    tail = " · ".join(x for x in (short(n["org"], 12), aw[1] if aw else "",
+                                  dday(n, now) or "마감일 공고문") if x)
     return {"title": short(n["title"], 40), "description": tail,
             "link": {"web_url": n["url"], "mobile_web_url": n["url"]}}
 
@@ -241,7 +292,8 @@ def item_of(n, now):
 def msg_many(new, now):
     out = ["🔔 새 공고 %d건 · %s %s" % (len(new), md(now), now.strftime("%H:%M"))]
     for k, n in enumerate(new[:8], 1):
-        out.append("%d. %s (%s)" % (k, short(n["title"], 28), dday(n, now) or "-"))
+        aw = award_of(n)
+        out.append("%d. %s%s (%s)" % (k, (aw[0] + " ") if aw else "", short(n["title"], 26), dday(n, now) or "-"))
     if len(new) > 8:
         out.append("…외 %d건은 전체 목록에서" % (len(new) - 8))
     return "\n".join(out)
@@ -266,7 +318,8 @@ def msg_digest(active, fresh, now, head="📋"):
 
     text = [title, summary]                    # 목록형이 거절될 때 쓰는 글자형(200자 안쪽)
     for n in core_new[:3]:
-        text.append("🔔 %s (%s)" % (short(n["title"], 24), dday(n, now) or "-"))
+        aw = award_of(n)
+        text.append("%s %s (%s)" % (aw[0] if aw else "🔔", short(n["title"], 24), dday(n, now) or "-"))
     for n in soon[:1]:
         text.append("⏰ %s (%s)" % (short(n["title"], 24), dday(n, now)))
     more = len(core_new) - 3 + max(len(soon) - 1, 0) + len(ref_new)
@@ -314,15 +367,19 @@ def deliver(msgs):
 
 def preview(send=True):
     """상태·페이지를 건드리지 않고, 지금 진행 중 공고로 새 카톡 양식을 미리 보낸다(첫 글자 🧪).
-    핵심 공고 2건(공고별 알림) + 아침 현황(최근 72시간 신규 기준) 1통."""
+    핵심 공고 2건(제안입찰 1·가격입찰 1을 우선, 공고별 알림) + 아침 현황(최근 72시간 신규 기준) 1통.
+    낙찰방법이 비어 있는 공고는 메모리에서만 보강한다(저장 안 함)."""
     db  = load_json(NOTICES_F, {})
     now = now_kst()
+    calls = backfill_award(db, now, 40) if SERVICE_KEY else 0
     active = sorted((n for n in db.values() if is_active(n, now) and relevant(n)),
                     key=lambda n: n["posted"], reverse=True)
     core  = [n for n in active if tier_of(n)[0] == "core"]
     since = (now - timedelta(hours=72)).strftime("%Y-%m-%d %H:%M")
     fresh = [n for n in active if n["found"] >= since]
-    msgs  = [(msg_one(n, now, head="🧪"), n["url"], [n["no"]], None) for n in core[:2]]
+    pick  = [next((n for n in core if (award_of(n) or "  ")[1].startswith(k)), None) for k in ("제안", "적격", "최저")]
+    pick  = [n for n in pick if n][:2] or core[:2]
+    msgs  = [(msg_one(n, now, head="🧪"), n["url"], [n["no"]], None) for n in pick]
     obj, text = msg_digest(active, fresh, now, head="🧪")
     msgs.append((text, CFG.get("pages_url", ""), [], obj))
 
@@ -331,8 +388,11 @@ def preview(send=True):
         sent, _, errs = deliver(msgs)
     if os.environ.get("GITHUB_OUTPUT"):
         open(os.environ["GITHUB_OUTPUT"], "a").write("deploy=false\n")
-    print(json.dumps({"preview": len(msgs), "kakao": "%d/%d" % (sent, len(msgs)),
+    print(json.dumps({"preview": len(msgs), "kakao": "%d/%d" % (sent, len(msgs)), "award_lookups": calls,
                       "active": len(active), "core": len(core), "fresh72h": len(fresh)}, ensure_ascii=False))
+    for n in core:
+        aw = award_of(n)
+        print("   %s %-8s | %s" % (aw[0] if aw else "?", (aw[1] if aw else "미확인"), short(n["title"], 40)))
     for text, _, _, obj in msgs:
         print("\n" + text + " [%d자]" % len(text))
         if obj:
@@ -464,6 +524,10 @@ def main():
     # 4) 오래된 공고 정리(기한 30일 경과) — seen에는 남아 재알림되지 않는다
     for no in [k for k, n in db.items() if (due_of(n) or now) < now - timedelta(days=30)]:
         del db[no]
+
+    # 4b) 낙찰방법(제안·적격심사·최저가) 없이 저장된 진행 중 공고 보강 — 처음 한 번만 몰리고(약 25건),
+    #     이후 신규 공고는 목록 응답에 이미 들어 있어 호출이 생기지 않는다
+    lookups += backfill_award(db, now, 25)
 
     active = [n for n in db.values() if is_active(n, now) and relevant(n)]
 
