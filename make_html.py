@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """진행 중 공고 전체 -> docs/index.html (GitHub Pages 공개용, 휴대폰 우선)
 
-g2b_scan.py가 부른다. 핵심 공고를 위에, 참고 공고는 아래 접힌 칸에 두고 각각 마감이 가까운 순으로 보여준다.
+g2b_scan.py가 부른다. 핵심 공고를 위에, 참고 공고는 아래 접힌 칸에 두고 각각 최신 공고순(게시일별 구분선)으로 보여준다.
 공고 한 건은 두 줄(왼쪽 D-day, 공고명 / 입찰 방식·기관·예산)이고, 누르면 세부(마감 시각·공고번호·매칭 근거)와
 [나라장터에서 공고 열기] 버튼이 펼쳐진다. 데이터는 페이지에 JSON으로 박아 넣고, D-day·NEW는 여는 시각 기준으로 계산한다.
 """
@@ -49,7 +49,7 @@ def _aw(n):
 def _rows(active):
     from g2b_scan import due_of, tier_of
     rows = []
-    for n in sorted(active, key=lambda n: (due_of(n), n.get("posted") or "")):
+    for n in sorted(active, key=lambda n: n.get("posted") or n["found"], reverse=True):
         tr, why = tier_of(n)
         lab, det, cls, short = _aw(n)
         rows.append({"t": n["title"], "o": n["org"], "d": n["dem"] if n["dem"] != n["org"] else "",
@@ -138,6 +138,10 @@ details.refs>summary::-webkit-details-marker{display:none}
 details.refs>summary .sec:after{content:"펼치기 ▾";font-weight:600}
 details.refs[open]>summary .sec:after{content:"접기 ▴"}
 .reflist .t{font-weight:600;color:var(--sub)}
+.grp{padding:9px 14px 5px;font-size:12.5px;font-weight:700;color:var(--sub);background:var(--bg);border-top:1px solid var(--line)}
+.grp:first-child{border-top:0}
+.grp.today{color:var(--accent)}
+.grp+details.it{border-top:0}
 .empty{color:var(--sub);text-align:center;padding:28px 0;font-size:14px}
 footer{color:var(--faint);font-size:12px;margin:22px 16px 0;line-height:1.6}
 </style>
@@ -150,7 +154,7 @@ footer{color:var(--faint);font-size:12px;margin:22px 16px 0;line-height:1.6}
     <div class="chips" id="chips"></div>
     <input type="search" id="q" placeholder="공고명·기관·공고번호 검색">
   </div>
-  <div class="sec"><span id="h-core"></span><span>마감 가까운 순</span></div>
+  <div class="sec"><span id="h-core"></span><span>최신 공고순</span></div>
   <div class="list" id="core"></div>
   <details class="refs" id="refs">
     <summary><div class="sec"><span id="h-ref"></span></div></summary>
@@ -174,7 +178,7 @@ const gen = P(D.gen);
 
 const rows = D.rows.map(r => Object.assign(r, {p_: P(r.p), due_: P(r.due), f_: P(r.f), c_: P(r.c)}))
   .filter(r => r.due_ >= now)
-  .sort((a, b) => a.due_ - b.due_ || b.p_ - a.p_);
+  .sort((a, b) => b.p_ - a.p_ || a.due_ - b.due_);
 rows.forEach(r => {
   r.isNew = r.f_ && (now - r.f_) < 24 * 3600e3;
   r.isChg = r.c_ && (now - r.c_) < 3 * 24 * 3600e3;
@@ -220,13 +224,25 @@ function item(r) {
     + '</dl><a class="open" href="' + esc(r.u) + '" target="_blank" rel="noopener">나라장터에서 공고 열기</a></div></details>';
 }
 
+// 게시일이 바뀔 때마다 "12/21(월) 게시 · 오늘" 구분선을 넣는다
+function grouped(list) {
+  let last = "";
+  return list.map(r => {
+    const k = dayKey(r.p_), g = dd(r.p_);
+    const head = k === last ? "" : '<div class="grp' + (g === 0 ? " today" : "") + '">' + md(r.p_) + " 게시"
+      + (g === 0 ? " · 오늘" : g === -1 ? " · 어제" : "") + "</div>";
+    last = k;
+    return head + item(r);
+  }).join("");
+}
+
 function draw() {
   const q = document.getElementById("q").value.trim().toLowerCase();
   const f = FILTERS.find(x => x[0] === filt)[2];
   const hit = r => f(r) && (!q || (r.t + " " + r.o + " " + r.d + " " + r.no).toLowerCase().includes(q));
   const core = rows.filter(r => r.tr === "core" && hit(r)), ref = rows.filter(r => r.tr !== "core" && hit(r));
-  document.getElementById("core").innerHTML = core.map(item).join("") || '<div class="empty">해당하는 핵심 공고가 없습니다.</div>';
-  document.getElementById("ref").innerHTML = ref.map(item).join("") || '<div class="empty">해당하는 참고 공고가 없습니다.</div>';
+  document.getElementById("core").innerHTML = grouped(core) || '<div class="empty">해당하는 핵심 공고가 없습니다.</div>';
+  document.getElementById("ref").innerHTML = grouped(ref) || '<div class="empty">해당하는 참고 공고가 없습니다.</div>';
   document.getElementById("h-core").textContent = "핵심 공고 " + core.length + "건";
   document.getElementById("h-ref").textContent = "참고 공고 " + ref.length + "건 · 키워드만 걸린 공고";
   document.querySelectorAll(".chip").forEach(b => b.classList.toggle("on", b.dataset.f === filt));
