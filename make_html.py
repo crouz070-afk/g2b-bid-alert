@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
-"""진행 중 공고 전체 -> docs/index.html (GitHub Pages 공개용)
+"""진행 중 공고 전체 -> docs/index.html (GitHub Pages 공개용, 휴대폰 우선)
 
-g2b_scan.py가 부른다. 최신 공고순(게시일시 내림차순)으로, 게시일별로 묶어 보여준다.
-데이터는 페이지에 JSON으로 박아 넣고, 신규·남은 날짜 표시는 브라우저가 여는 시각 기준으로 계산한다.
+g2b_scan.py가 부른다. 핵심 공고를 위에, 참고 공고는 아래 접힌 칸에 두고 각각 마감이 가까운 순으로 보여준다.
+공고 한 건은 두 줄(왼쪽 D-day, 공고명 / 입찰 방식·기관·예산)이고, 누르면 세부(마감 시각·공고번호·매칭 근거)와
+[나라장터에서 공고 열기] 버튼이 펼쳐진다. 데이터는 페이지에 JSON으로 박아 넣고, D-day·NEW는 여는 시각 기준으로 계산한다.
 """
 import hashlib, json, os, re
 
@@ -29,20 +30,37 @@ def _iso(s):
     return "%sT%s" % m.groups() if m else ""
 
 
+def _aw(n):
+    """(이름, 세부, 색 구분, 짧은 표시) — 예: ('제안입찰', '기술 80 : 가격 20', 'prop', '제안 80:20')."""
+    from g2b_scan import award_of
+    aw = award_of(n)
+    if not aw:
+        return "", "", "", ""
+    icon, lab, det = aw
+    cls = "prop" if icon == "📝" else ("price" if icon == "💲" else "etc")
+    short = lab
+    if lab == "제안입찰" and n.get("tech"):
+        short = "제안 %s:%s" % (n["tech"], n.get("pr") or "-")
+    elif lab in ("적격심사", "최저가") and n.get("lw"):
+        short = "%s %s%%" % (lab, n["lw"])
+    return lab, det, cls, short
+
+
 def _rows(active):
-    from g2b_scan import due_of, award_of
+    from g2b_scan import due_of, tier_of
     rows = []
-    for n in sorted(active, key=lambda n: n.get("posted") or n["found"], reverse=True):
-        aw = award_of(n)
-        rows.append({"a": aw[1] if aw else "", "ad": aw[2] if aw else "",
-                     "t": n["title"], "o": n["org"], "d": n["dem"] if n["dem"] != n["org"] else "",
+    for n in sorted(active, key=lambda n: (due_of(n), n.get("posted") or "")):
+        tr, why = tier_of(n)
+        lab, det, cls, short = _aw(n)
+        rows.append({"t": n["title"], "o": n["org"], "d": n["dem"] if n["dem"] != n["org"] else "",
                      "b": n["biz"], "p": _iso(n.get("posted")) or _iso(n["found"]),
                      "due": due_of(n).strftime("%Y-%m-%dT%H:%M"),
                      "dk": "마감" if n.get("close") else ("개찰" if n.get("open") else "기한"),
                      "m": n["method"], "w": _won(n["budget"]),
                      "k": n["kw"], "l": [x.split("/")[0] for x in n["lic"]],
                      "u": n["url"], "f": _iso(n["found"]), "c": _iso(n.get("changed", "")),
-                     "no": n["no"]})
+                     "no": n["no"], "tr": tr, "y": why,
+                     "a": lab, "ad": det, "ac": cls, "as": short})
     return rows
 
 
@@ -63,121 +81,161 @@ TEMPLATE = r"""<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>나라장터 진행 중 공고</title>
+<meta name="theme-color" content="#f4f5f7">
+<title>나라장터 공고</title>
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#1b1f24;--sub:#5d6670;--line:#e3e6ea;--accent:#2457c5;
---new:#d9480f;--newbg:#fff1e8;--hot:#c92a2a;--hotbg:#fff0f0;--chip:#eef1f5;--chg:#7048e8;--chgbg:#f3f0ff}
-@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--ink:#e8eaed;--sub:#9aa3ad;--line:#2b3138;
---accent:#7aa2ff;--new:#ff9a5c;--newbg:#3a2418;--hot:#ff7b7b;--hotbg:#3a1c1c;--chip:#262c33;--chg:#b197fc;--chgbg:#2a2440}}
+:root{--bg:#f4f5f7;--card:#fff;--ink:#16191d;--sub:#6b7480;--faint:#9aa1aa;--line:#e5e8ec;--accent:#2457c5;
+--red:#e03131;--redbg:#fff0f0;--org:#d9480f;--orgbg:#fff4e6;--grybg:#f1f3f5;
+--prop:#1864ab;--propbg:#e7f5ff;--price:#2b8a3e;--pricebg:#ebfbee;--etc:#5c636b;--etcbg:#f1f3f5;--new:#d9480f}
+@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--ink:#e9ecef;--sub:#a0a8b1;--faint:#6d757e;--line:#2a3037;
+--accent:#7aa2ff;--red:#ff8787;--redbg:#3a1d1d;--org:#ffa94d;--orgbg:#3a2a18;--grybg:#22272e;
+--prop:#74c0fc;--propbg:#1b2b3b;--price:#8ce99a;--pricebg:#1c2e21;--etc:#adb5bd;--etcbg:#262b31;--new:#ffa94d}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere}
-.wrap{max-width:760px;margin:0 auto;padding:16px}
-h1{font-size:20px;margin:4px 0 2px}
-.meta{color:var(--sub);font-size:13px}
-.stats{display:flex;gap:8px;margin:14px 0 10px;flex-wrap:wrap}
-.stat{flex:1 1 0;min-width:96px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;text-align:left;color:inherit;font:inherit}
-.stat b{display:block;font-size:20px}
-.stat span{color:var(--sub);font-size:12px}
-.stat.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
-input[type=search]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;margin-bottom:6px}
-.day{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--sub)}
-.day.hot{color:var(--hot)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
-.card a.t{color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px}
-.card a.t:hover{color:var(--accent);text-decoration:underline}
-.row{display:flex;flex-wrap:wrap;gap:4px 10px;color:var(--sub);font-size:13px;margin-top:4px}
-.badges{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:4px}
-.bd{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--sub)}
-.bd.new{background:var(--newbg);color:var(--new)}
-.bd.hot{background:var(--hotbg);color:var(--hot)}
-.bd.chg{background:var(--chgbg);color:var(--chg)}
-.bd.prop{background:#e7f5ff;color:#1864ab}.bd.price{background:#ebfbee;color:#2b8a3e}
-@media (prefers-color-scheme:dark){.bd.prop{background:#1c2b3a;color:#74c0fc}.bd.price{background:#1d2e22;color:#8ce99a}}
-.due{font-weight:700;color:var(--ink)}
-.due.hot{color:var(--hot)}
-.empty{color:var(--sub);text-align:center;padding:40px 0}
-footer{color:var(--sub);font-size:12px;margin:24px 0 8px;line-height:1.6}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:720px;margin:0 auto;padding:0 0 32px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 14px 10px;border-bottom:1px solid var(--line)}
+h1{font-size:19px;margin:0;letter-spacing:-.2px}
+.meta{color:var(--sub);font-size:12.5px;margin-top:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;margin:10px -14px 8px;padding:0 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 13px;font:inherit;font-size:14px;cursor:pointer}
+.chip b{font-weight:700;margin-left:3px;color:var(--sub)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip.on b{color:var(--bg);opacity:.8}
+input[type=search]{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.sec{margin:16px 0 6px;padding:0 16px;font-size:13px;font-weight:700;color:var(--sub);display:flex;justify-content:space-between}
+.list{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media (min-width:600px){.list{margin:0 12px;border:1px solid var(--line);border-radius:14px;overflow:hidden}}
+details.it{border-top:1px solid var(--line)}
+details.it:first-child{border-top:0}
+details.it>summary{list-style:none;display:grid;grid-template-columns:54px 1fr;gap:0 12px;padding:12px 14px;cursor:pointer}
+details.it>summary::-webkit-details-marker{display:none}
+details.it[open]>summary{background:var(--grybg)}
+.dd{grid-row:1/3;align-self:start;text-align:center;border-radius:10px;padding:6px 0 5px;background:var(--grybg);color:var(--sub);font-weight:800;font-size:15px;line-height:1.15}
+.dd small{display:block;font-size:11px;font-weight:600;margin-top:2px;opacity:.85}
+.dd.d3{background:var(--redbg);color:var(--red)}
+.dd.d7{background:var(--orgbg);color:var(--org)}
+.t{font-weight:650;font-size:15.5px;line-height:1.38;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.l2{display:flex;flex-wrap:wrap;align-items:center;gap:3px 7px;margin-top:4px;font-size:13px;color:var(--sub)}
+.aw{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--etcbg);color:var(--etc)}
+.aw.prop{background:var(--propbg);color:var(--prop)}
+.aw.price{background:var(--pricebg);color:var(--price)}
+.nw{font-size:11px;font-weight:800;color:var(--new)}
+.cg{font-size:11px;font-weight:800;color:#7048e8}
+.dot:before{content:"·";margin-right:7px;color:var(--faint)}
+.more{padding:2px 14px 14px 80px;background:var(--grybg);font-size:13.5px}
+.more dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0}
+.more dt{color:var(--sub)}
+.more dd{margin:0}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:999px;background:var(--card);border:1px solid var(--line);margin:0 4px 3px 0}
+.open{display:block;margin-top:12px;padding:11px;border-radius:10px;background:var(--accent);color:#fff;text-align:center;font-weight:700;text-decoration:none}
+@media (max-width:420px){.more{padding-left:14px}}
+details.refs>summary{list-style:none;cursor:pointer}
+details.refs>summary::-webkit-details-marker{display:none}
+details.refs>summary .sec:after{content:"펼치기 ▾";font-weight:600}
+details.refs[open]>summary .sec:after{content:"접기 ▴"}
+.reflist .t{font-weight:600;color:var(--sub)}
+.empty{color:var(--sub);text-align:center;padding:28px 0;font-size:14px}
+footer{color:var(--faint);font-size:12px;margin:22px 16px 0;line-height:1.6}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>나라장터 진행 중 공고</h1>
-  <div class="meta" id="meta"></div>
-  <div class="stats">
-    <button class="stat on" data-f="all"><b id="c-all">0</b><span>진행 중 전체</span></button>
-    <button class="stat" data-f="new"><b id="c-new">0</b><span>신규 (24시간)</span></button>
-    <button class="stat" data-f="today"><b id="c-today">0</b><span>오늘 게시</span></button>
+  <div class="top">
+    <h1>나라장터 공고</h1>
+    <div class="meta" id="meta"></div>
+    <div class="chips" id="chips"></div>
+    <input type="search" id="q" placeholder="공고명·기관·공고번호 검색">
   </div>
-  <input type="search" id="q" placeholder="공고명·기관 검색">
-  <div id="list"></div>
-  <footer>회계·감사·세무·재무·원가·경영진단·가치평가·자문 키워드 또는 회계법인·공인회계사·세무법인·원가검토기관 면허제한 공고.
-  마감이 지나거나 취소된 공고는 자동으로 빠집니다. 공고명을 누르면 나라장터 공고로 이동합니다. 공고번호로도 검색됩니다.</footer>
+  <div class="sec"><span id="h-core"></span><span>마감 가까운 순</span></div>
+  <div class="list" id="core"></div>
+  <details class="refs" id="refs">
+    <summary><div class="sec"><span id="h-ref"></span></div></summary>
+    <div class="list reflist" id="ref"></div>
+  </details>
+  <footer>핵심 = 회계감사·결산·세무진단·원가계산·재무자문 등 회계법인 업무이거나 회계법인·세무법인 면허제한 공고(카톡 즉시 알림).
+  참고 = 키워드만 걸린 공고(아침 현황에만). 공고를 누르면 세부와 나라장터 바로가기가 나옵니다. 마감이 지나거나 취소된 공고는 자동으로 빠집니다.</footer>
 </div>
 <script>
 const D = {{DATA}};
 const WD = "일월화수목금토";
 const now = new Date();
 const P = s => s ? new Date(s + ":00+09:00") : null;
-const gen = P(D.gen);
-const kst = d => new Date(d.getTime() + 9 * 3600e3);          // KST 달력 계산용
+const kst = d => new Date(d.getTime() + 9 * 3600e3);
 const dayKey = d => kst(d).toISOString().slice(0, 10);
 const md = d => { const k = kst(d); return (k.getUTCMonth()+1) + "/" + k.getUTCDate() + "(" + WD[k.getUTCDay()] + ")"; };
 const hm = d => kst(d).toISOString().slice(11, 16);
 const dd = d => Math.round((Date.parse(dayKey(d)) - Date.parse(dayKey(now))) / 864e5);
 const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const gen = P(D.gen);
 
 const rows = D.rows.map(r => Object.assign(r, {p_: P(r.p), due_: P(r.due), f_: P(r.f), c_: P(r.c)}))
   .filter(r => r.due_ >= now)
-  .sort((a, b) => b.p_ - a.p_);
+  .sort((a, b) => a.due_ - b.due_ || b.p_ - a.p_);
 rows.forEach(r => {
   r.isNew = r.f_ && (now - r.f_) < 24 * 3600e3;
-  r.isToday = dayKey(r.p_) === dayKey(now);
   r.isChg = r.c_ && (now - r.c_) < 3 * 24 * 3600e3;
+  r.dn = dd(r.due_);
 });
 
-document.getElementById("meta").textContent =
-  "갱신 " + md(gen) + " " + hm(gen) + " · 최신 공고순 · 평일 업무시간 5분마다 확인";
-document.getElementById("c-all").textContent = rows.length;
-document.getElementById("c-new").textContent = rows.filter(r => r.isNew).length;
-document.getElementById("c-today").textContent = rows.filter(r => r.isToday).length;
-
+const FILTERS = [
+  ["all", "전체", r => true],
+  ["prop", "📝 제안입찰", r => r.ac === "prop"],
+  ["price", "💲 가격입찰", r => r.ac === "price"],
+  ["new", "새 공고", r => r.isNew],
+  ["soon", "마감 3일 이내", r => r.dk !== "기한" && r.dn <= 3],
+];
 let filt = "all";
+
+document.getElementById("meta").textContent = "갱신 " + md(gen) + " " + hm(gen) + " · 평일 5분마다 확인";
+
+function item(r) {
+  const est = r.dk === "기한";            // 마감·개찰일이 없어 게시+14일로 잡은 공고
+  const cls = est ? "" : r.dn <= 3 ? " d3" : r.dn <= 7 ? " d7" : "";
+  const dlab = est ? "?" : r.dn <= 0 ? "오늘" : "D-" + r.dn;
+  const dsub = est ? "공고문" : md(r.due_).replace(/\(.\)/, "");
+  const l2 = [];
+  if (r.isNew) l2.push('<span class="nw">NEW</span>');
+  if (r.isChg) l2.push('<span class="cg">정정</span>');
+  if (r.as) l2.push('<span class="aw ' + esc(r.ac) + '">' + esc(r.as) + "</span>");
+  l2.push("<span>" + esc(r.o) + "</span>");
+  if (r.w) l2.push('<span class="dot">' + esc(r.w) + "</span>");
+  const match = r.l.map(x => x + " 면허").concat(r.k).map(x => '<span class="tag">' + esc(x) + "</span>").join("");
+  return '<details class="it"><summary>'
+    + '<div class="dd' + cls + '">' + dlab + "<small>" + dsub + "</small></div>"
+    + '<div class="t">' + esc(r.t) + "</div>"
+    + '<div class="l2">' + l2.join("") + "</div></summary>"
+    + '<div class="more"><dl>'
+    + (r.a ? "<dt>입찰 방식</dt><dd>" + esc(r.a) + (r.ad ? " · " + esc(r.ad) : "") + "</dd>" : "")
+    + (est ? "<dt>마감</dt><dd>공고문 확인 (데이터에 마감일 없음)</dd>"
+           : "<dt>" + r.dk + "</dt><dd>" + md(r.due_) + " " + hm(r.due_) + "</dd>")
+    + "<dt>기관</dt><dd>" + esc(r.o) + (r.d ? " → " + esc(r.d) : "") + "</dd>"
+    + "<dt>예산·계약</dt><dd>" + [r.w, r.m, r.b].filter(Boolean).map(esc).join(" · ") + "</dd>"
+    + "<dt>게시</dt><dd>" + md(r.p_) + " " + hm(r.p_) + "</dd>"
+    + "<dt>공고번호</dt><dd>" + esc(r.no) + "</dd>"
+    + "<dt>매칭</dt><dd>" + (match || "-") + "</dd>"
+    + '</dl><a class="open" href="' + esc(r.u) + '" target="_blank" rel="noopener">나라장터에서 공고 열기</a></div></details>';
+}
+
 function draw() {
   const q = document.getElementById("q").value.trim().toLowerCase();
-  const xs = rows.filter(r => (filt === "all" || (filt === "new" && r.isNew) || (filt === "today" && r.isToday))
-    && (!q || (r.t + " " + r.o + " " + r.d + " " + r.no).toLowerCase().includes(q)));
-  let html = "", last = "";
-  for (const r of xs) {
-    const k = dayKey(r.p_), n = -dd(r.p_);
-    if (k !== last) {
-      const lab = n === 0 ? "오늘" : n === 1 ? "어제" : n + "일 전";
-      html += '<div class="day' + (n === 0 ? " hot" : "") + '">' + md(r.p_) + " 게시 · " + lab + "</div>";
-      last = k;
-    }
-    const b = [];
-    if (r.isNew) b.push('<span class="bd new">NEW</span>');
-    if (r.isChg) b.push('<span class="bd chg">정정</span>');
-    if (r.a) b.push('<span class="bd ' + (/제안|2단계/.test(r.a) ? "prop" : /적격|최저/.test(r.a) ? "price" : "")
-      + '" title="' + esc(r.ad) + '">' + esc(r.a) + (r.ad ? " · " + esc(r.ad) : "") + "</span>");
-    b.push('<span class="bd">' + esc(r.b) + "</span>");
-    r.l.forEach(x => b.push('<span class="bd">' + esc(x) + "</span>"));
-    if (!r.l.length) r.k.forEach(x => b.push('<span class="bd">' + esc(x) + "</span>"));
-    html += '<div class="card"><div class="badges">' + b.join("") + "</div>"
-      + '<a class="t" href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.t) + "</a>"
-      + '<div class="row"><span class="due">' + hm(r.p_) + " 게시</span>"
-      + (r.w ? "<span>" + r.w + "</span>" : "") + (r.m ? "<span>" + esc(r.m) + "</span>" : "")
-      + "<span>" + esc(r.no) + "</span></div>"
-      + '<div class="row"><span>' + esc(r.o) + (r.d ? " → " + esc(r.d) : "") + "</span>"
-      + "<span>" + r.dk + " " + md(r.due_) + "</span></div></div>";
-  }
-  document.getElementById("list").innerHTML = html || '<div class="empty">해당 공고가 없습니다.</div>';
+  const f = FILTERS.find(x => x[0] === filt)[2];
+  const hit = r => f(r) && (!q || (r.t + " " + r.o + " " + r.d + " " + r.no).toLowerCase().includes(q));
+  const core = rows.filter(r => r.tr === "core" && hit(r)), ref = rows.filter(r => r.tr !== "core" && hit(r));
+  document.getElementById("core").innerHTML = core.map(item).join("") || '<div class="empty">해당하는 핵심 공고가 없습니다.</div>';
+  document.getElementById("ref").innerHTML = ref.map(item).join("") || '<div class="empty">해당하는 참고 공고가 없습니다.</div>';
+  document.getElementById("h-core").textContent = "핵심 공고 " + core.length + "건";
+  document.getElementById("h-ref").textContent = "참고 공고 " + ref.length + "건 · 키워드만 걸린 공고";
+  document.querySelectorAll(".chip").forEach(b => b.classList.toggle("on", b.dataset.f === filt));
+  if (q) document.getElementById("refs").open = true;
 }
-document.querySelectorAll(".stat").forEach(b => b.onclick = () => {
-  document.querySelectorAll(".stat").forEach(x => x.classList.remove("on"));
-  b.classList.add("on"); filt = b.dataset.f; draw();
-});
+// 필터 칩은 한 번만 그린다(다시 그리면 가로 스크롤 위치가 흔들림)
+document.getElementById("chips").innerHTML = FILTERS.map(x =>
+  '<button class="chip" data-f="' + x[0] + '">' + x[1] + "<b>" + rows.filter(x[2]).length + "</b></button>").join("");
+document.querySelectorAll(".chip").forEach(b => b.onclick = () => { filt = b.dataset.f; draw(); });
 document.getElementById("q").oninput = draw;
 draw();
 </script>
