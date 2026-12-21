@@ -93,27 +93,56 @@ def access_token():
 _TOKEN = None
 
 
-def send(text, link_url="", button_title="전체 현황"):
-    """텍스트 템플릿으로 나에게 보내기. 링크는 버튼이 된다.
-    링크 도메인은 카카오 앱의 [제품 링크 관리] > [웹 도메인]에 등록돼 있어야 한다."""
+def _link(url):
+    return {"web_url": url, "mobile_web_url": url} if url else {}
+
+
+def _post_obj(obj):
     global _TOKEN
-    link = {"web_url": link_url, "mobile_web_url": link_url} if link_url else {}
     tok = _TOKEN = _TOKEN or access_token()     # 한 실행에서 여러 통 보낼 때 토큰 갱신은 1번만
-
-    def _send(t):
-        obj = {"object_type": "text", "text": t, "link": link}
-        if link_url:
-            obj["button_title"] = button_title
-        return _post_form(SEND_URL, {"template_object": json.dumps(obj, ensure_ascii=False)},
-                          {"Authorization": "Bearer " + tok})
-
-    try:
-        res = _send(text[:2000])
-    except RuntimeError:
-        res = _send(text[:190] + "…")    # 길이 거절 대비: 앞부분만이라도 보낸다
+    res = _post_form(SEND_URL, {"template_object": json.dumps(obj, ensure_ascii=False)},
+                     {"Authorization": "Bearer " + tok})
     if res.get("result_code") not in (0, None):
         raise RuntimeError("카카오 발송 실패: %s" % res)
     return res
+
+
+def send(text, link_url="", button_title="전체 현황", buttons=None):
+    """텍스트 템플릿으로 나에게 보내기.
+    buttons=[(제목, URL), ...] 최대 2개. 거절되면 첫 버튼 하나(button_title)로 다시 보낸다.
+    링크 도메인은 카카오 앱의 [제품 링크 관리] > [웹 도메인]에 등록돼 있어야 한다."""
+    buttons = [(t, u) for t, u in (buttons or []) if u][:2]
+    if buttons and not link_url:
+        link_url, button_title = buttons[0][1], buttons[0][0]
+
+    def _send(t, with_buttons):
+        obj = {"object_type": "text", "text": t, "link": _link(link_url)}
+        if with_buttons and buttons:
+            obj["buttons"] = [{"title": bt, "link": _link(bu)} for bt, bu in buttons]
+        elif link_url:
+            obj["button_title"] = button_title
+        return _post_obj(obj)
+
+    attempts = [(text[:2000], True, "버튼 %d개" % len(buttons))]
+    if len(buttons) >= 2:
+        attempts.append((text[:2000], False, "버튼 1개"))
+    attempts.append((text[:190] + "…", False, "앞 190자"))
+    errors = []
+    for t, wb, how in attempts:
+        try:
+            res = _send(t, wb)
+        except RuntimeError as e:
+            errors.append(str(e)[:200])
+            continue
+        if errors:
+            print("[warn] 카카오 대체 발송(%s): %s" % (how, errors[-1]), file=sys.stderr)
+        return res
+    raise RuntimeError("카카오 발송 실패: %s" % " / ".join(errors))
+
+
+def send_obj(obj):
+    """목록형 등 완성된 템플릿 객체를 그대로 보낸다."""
+    return _post_obj(obj)
 
 
 if __name__ == "__main__":

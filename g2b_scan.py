@@ -16,6 +16,13 @@ GitHub Actions / 로컬 공용. 시각은 항상 KST 기준으로 계산한다.
   python g2b_scan.py --notify         # 위 + 카카오톡 발송
   python g2b_scan.py --hours 24 --dry # 상태·발송 없이 테스트(결과만 출력)
   python g2b_scan.py --digest         # 아침 현황을 지금 만든다(--notify와 함께면 발송)
+  python g2b_scan.py --preview        # 상태·페이지 변경 없이 새 카톡 양식 미리보기 발송(--no-send면 출력만)
+                                      # Actions에선 preview.flag를 커밋하면 다음 실행 1회가 미리보기를 보낸다
+
+알림 등급(config.json):
+  핵심 = core_keywords(회계감사·결산·세무진단·원가계산 등) 또는 회계법인·세무법인·원가계산 면허제한
+         → 공고별 카톡 즉시
+  참고 = 일반 키워드만 걸린 공고 → 아침 현황·전체 목록에만
 
 환경변수:
   G2B_SERVICE_KEY       공공데이터포털 서비스키(필수, config.json 값보다 우선)
@@ -56,6 +63,39 @@ def _pat(s):
 
 KWP = [(k, _pat(k)) for k in CFG["keywords"]]
 EXC = [_pat(x) for x in CFG["exclude_patterns"]]
+CORE_P   = [(k, _pat(k)) for k in CFG.get("core_keywords", [])]
+CORE_EXC = [_pat(x) for x in CFG.get("core_exclude", [])]
+CORE_LIC = CFG.get("core_license_keywords", [])
+
+
+def kw_of(title):
+    """공고명 키워드 매칭. 제외어는 공백으로 치환(붙여쓰기 재생성 방지)."""
+    t = title or ""
+    for ex in EXC:
+        t = ex.sub(" ", t)
+    return [k for k, pt in KWP if pt.search(t)]
+
+
+def tier_of(n):
+    """('core', 사유) = 회계법인이 실제로 입찰할 업무 → 즉시 카톡
+       ('ref',  사유) = 키워드만 걸린 참고 공고 → 아침 현황·페이지에만.
+    핵심어는 원래 공고명에서 찾는다(일반 제외어 '감사용'이 '회계감사 용역'을 지우는 문제 회피)."""
+    t = n.get("title", "")
+    for ex in CORE_EXC:
+        t = ex.sub(" ", t)
+    for k, pt in CORE_P:
+        if pt.search(t):
+            return "core", k
+    for nm in n.get("lic", []):
+        if any(k in nm for k in CORE_LIC):
+            return "core", nm.split("/")[0] + " 면허"
+    kw = kw_of(n.get("title", "")) or n.get("kw") or [""]
+    return "ref", kw[0]
+
+
+def relevant(n):
+    """지금 기준(제외어 추가 반영)으로도 매칭되는 공고인가. 예전에 잡힌 오매칭을 목록에서 뺀다."""
+    return bool(n.get("lic")) or (SUF.get(n.get("biz", "")) in CFG["keyword_scope"] and bool(kw_of(n.get("title", ""))))
 
 
 # ---------------------------------------------------------------- API
@@ -155,27 +195,55 @@ def to_notice(it, suf, kw, lic, found):
 
 
 # ---------------------------------------------------------------- 카톡 문안
-def msg_one(n):
-    """공고 1건 = 카톡 1통. 바로 입찰 판단에 필요한 것만, 버튼은 나라장터 공고 직결."""
-    p = pdt(n.get("posted"))
-    org = n["org"] + (" → " + n["dem"] if n.get("dem") and n["dem"] != n["org"] else "")
-    meta = " · ".join(x for x in (n["biz"], n.get("method"), won(n.get("budget"))) if x)
-    match = " · ".join(n["kw"] + [x.split("/")[0] for x in n["lic"]])
-    lines = ["[나라장터 신규]", n["title"], org, meta,
-             "공고번호 %s-%s" % (n["no"], n.get("ord", "000"))]
-    if p:
-        lines.append("게시 %s %s" % (md(p), p.strftime("%H:%M")))
-    if match:
-        lines.append("매칭 " + match)
+# 휴대폰 알림 미리보기에 첫 줄(업무 종류)이 먼저 보이게 하고, 한 통은 200자 안쪽으로 맞춘다.
+def dday(n, now):
+    """'D-7' / '오늘 마감' / '' (마감일 없음)."""
+    c = pdt(n.get("close"))
+    if not c:
+        return ""
+    d = (c.date() - now.date()).days
+    return "오늘 마감" if d == 0 else ("D-%d" % d if d > 0 else "마감 지남")
+
+
+def due_line(n, now):
+    c = pdt(n.get("close"))
+    if c:
+        return "⏰ 마감 %s %s (%s)" % (md(c), c.strftime("%H:%M"), dday(n, now))
+    o = pdt(n.get("open"))
+    if o:
+        return "⏰ 개찰 %s %s" % (md(o), o.strftime("%H:%M"))
+    return "⏰ 마감일은 공고문 확인"
+
+
+def org_of(n):
+    return n["org"] + (" → " + n["dem"] if n.get("dem") and n["dem"] != n["org"] else "")
+
+
+def msg_one(n, now, head="🔔"):
+    """공고 1건 = 카톡 1통. 버튼: [공고 열기](나라장터 직결) [전체 목록]."""
+    _, why = tier_of(n)
+    meta = " · ".join(x for x in (won(n.get("budget")), n.get("method")) if x)
+    lines = ["%s %s · 새 공고" % (head, why), "", short(n["title"], 80), "",
+             "🏛 " + short(org_of(n), 40)]
+    if meta:
+        lines.append("💰 " + meta)
+    lines.append(due_line(n, now))
     return "\n".join(lines)
 
 
+def item_of(n, now):
+    """목록형 카톡 한 줄: 제목 / '기관 · 마감 D-n'."""
+    tail = " · ".join(x for x in (short(n["org"], 14), dday(n, now) or "마감일 공고문") if x)
+    return {"title": short(n["title"], 40), "description": tail,
+            "link": {"web_url": n["url"], "mobile_web_url": n["url"]}}
+
+
 def msg_many(new, now):
-    out = ["[나라장터 신규] %d건 · %s %s" % (len(new), md(now), now.strftime("%H:%M"))]
-    for k, n in enumerate(new[:20], 1):
-        out.append("%d. %s\n   %s · %s" % (k, short(n["title"], 42), short(n["org"], 16), n["no"]))
-    if len(new) > 20:
-        out.append("…외 %d건은 전체 현황에서" % (len(new) - 20))
+    out = ["🔔 새 공고 %d건 · %s %s" % (len(new), md(now), now.strftime("%H:%M"))]
+    for k, n in enumerate(new[:8], 1):
+        out.append("%d. %s (%s)" % (k, short(n["title"], 28), dday(n, now) or "-"))
+    if len(new) > 8:
+        out.append("…외 %d건은 전체 목록에서" % (len(new) - 8))
     return "\n".join(out)
 
 
@@ -184,16 +252,93 @@ def msg_cancel(cancelled):
                      ["✕ %s (%s)" % (short(n["title"], 40), n["no"]) for n in cancelled])
 
 
-def msg_digest(active, fresh, now):
-    out = ["[나라장터] %s %s" % (md(now), "아침 현황" if now.hour < 12 else "%d시 현황" % now.hour),
-           "진행 중 %d건 · 지난 현황 이후 신규 %d건" % (len(active), len(fresh))]
-    for k, n in enumerate(fresh[:20], 1):
-        p = pdt(n.get("posted"))
-        out.append("%d. %s\n   %s · %s 게시" % (k, short(n["title"], 42), short(n["org"], 16),
-                                               "%s %s" % (md(p), p.strftime("%H:%M")) if p else "-"))
-    if len(fresh) > 20:
-        out.append("…외 %d건은 전체 현황에서" % (len(fresh) - 20))
-    return "\n".join(out)
+def msg_digest(active, fresh, now, head="📋"):
+    """아침 현황. (목록형 템플릿, 글자형 대체문안)을 돌려준다.
+    목록형: 머리글 = 날짜·새 공고 수, 항목 = 새 핵심 → 마감 임박 핵심 → 새 참고 순으로 최대 3개(누르면 나라장터)."""
+    core_new = [n for n in fresh if tier_of(n)[0] == "core"]
+    ref_new  = [n for n in fresh if tier_of(n)[0] != "core"]
+    act_core = [n for n in active if tier_of(n)[0] == "core"]
+    soon = sorted((n for n in act_core if n not in core_new and dday(n, now) in ("오늘 마감", "D-1", "D-2", "D-3")),
+                  key=lambda n: n["close"])
+    title = "%s %s %s" % (head, md(now), "아침 현황" if now.hour < 12 else "%d시 현황" % now.hour)
+    summary = "새 공고 핵심 %d · 참고 %d / 진행 중 핵심 %d" % (len(core_new), len(ref_new), len(act_core))
+    picks = (core_new + soon + ref_new)[:3]
+
+    text = [title, summary]                    # 목록형이 거절될 때 쓰는 글자형(200자 안쪽)
+    for n in core_new[:3]:
+        text.append("🔔 %s (%s)" % (short(n["title"], 24), dday(n, now) or "-"))
+    for n in soon[:1]:
+        text.append("⏰ %s (%s)" % (short(n["title"], 24), dday(n, now)))
+    more = len(core_new) - 3 + max(len(soon) - 1, 0) + len(ref_new)
+    if more > 0:
+        text.append("외 %d건은 전체 목록에서" % more)
+    text = "\n".join(text)
+
+    obj = None
+    if len(picks) >= 2:       # 목록형은 항목이 2개 이상일 때만
+        hdr = "%s · 새 핵심 %d건" % (title, len(core_new)) if core_new else "%s · 마감 임박" % title
+        obj = {"object_type": "list", "header_title": hdr,
+               "header_link": {"web_url": CFG.get("pages_url", ""), "mobile_web_url": CFG.get("pages_url", "")},
+               "contents": [item_of(n, now) for n in picks],
+               "buttons": [{"title": "전체 목록", "link": {"web_url": CFG.get("pages_url", ""),
+                                                        "mobile_web_url": CFG.get("pages_url", "")}}]}
+    return obj, text
+
+
+# ---------------------------------------------------------------- 발송
+def deliver(msgs):
+    """msgs: (글자형 문안, 링크, 대상 공고번호들, 목록형 템플릿 또는 None).
+    목록형이 거절되면 글자형으로 보낸다. 반환: (보낸 통수, 실패한 공고번호들, 실패 통수)."""
+    import kakao_notify
+    pages = CFG.get("pages_url", "")
+    sent, failed, errs = 0, [], 0
+    for text, link, nos, obj in msgs:
+        try:
+            if obj:
+                try:
+                    kakao_notify.send_obj(obj)
+                except Exception as e:
+                    print("[warn] 목록형 카톡 실패 → 글자형으로 보냄: %s" % e, file=sys.stderr)
+                    kakao_notify.send(text, buttons=[("전체 목록", pages)])
+            elif link and link != pages:
+                kakao_notify.send(text, buttons=[("공고 열기", link), ("전체 목록", pages)])
+            else:
+                kakao_notify.send(text, buttons=[("전체 목록", pages)] if pages else None)
+            sent += 1
+        except Exception as e:
+            failed += nos
+            errs += 1
+            print("[error] kakao: %s" % e, file=sys.stderr)
+    return sent, failed, errs
+
+
+def preview(send=True):
+    """상태·페이지를 건드리지 않고, 지금 진행 중 공고로 새 카톡 양식을 미리 보낸다(첫 글자 🧪).
+    핵심 공고 2건(공고별 알림) + 아침 현황(최근 72시간 신규 기준) 1통."""
+    db  = load_json(NOTICES_F, {})
+    now = now_kst()
+    active = sorted((n for n in db.values() if is_active(n, now) and relevant(n)),
+                    key=lambda n: n["posted"], reverse=True)
+    core  = [n for n in active if tier_of(n)[0] == "core"]
+    since = (now - timedelta(hours=72)).strftime("%Y-%m-%d %H:%M")
+    fresh = [n for n in active if n["found"] >= since]
+    msgs  = [(msg_one(n, now, head="🧪"), n["url"], [n["no"]], None) for n in core[:2]]
+    obj, text = msg_digest(active, fresh, now, head="🧪")
+    msgs.append((text, CFG.get("pages_url", ""), [], obj))
+
+    sent, errs = 0, 0
+    if send and os.environ.get("KAKAO_REST_KEY"):
+        sent, _, errs = deliver(msgs)
+    if os.environ.get("GITHUB_OUTPUT"):
+        open(os.environ["GITHUB_OUTPUT"], "a").write("deploy=false\n")
+    print(json.dumps({"preview": len(msgs), "kakao": "%d/%d" % (sent, len(msgs)),
+                      "active": len(active), "core": len(core), "fresh72h": len(fresh)}, ensure_ascii=False))
+    for text, _, _, obj in msgs:
+        print("\n" + text + " [%d자]" % len(text))
+        if obj:
+            print(json.dumps(obj, ensure_ascii=False))
+    if errs:
+        sys.exit(2)
 
 
 # ---------------------------------------------------------------- main
@@ -206,6 +351,14 @@ def main():
         notify = False
     force_digest = "--digest" in args
     hours  = float(args[args.index("--hours") + 1]) if "--hours" in args else None
+
+    # 카톡 미리보기: --preview, 또는 리포지토리에 preview.flag를 올리면 다음 실행 1회가 스캔 대신 미리보기를
+    # 보내고 플래그를 지운다(워크플로 파일을 고치지 않고 시험하기 위함. 결과 커밋 단계가 삭제를 커밋한다).
+    flag = os.path.join(DIR, "preview.flag")
+    if "--preview" in args or ("--notify" in args and os.path.exists(flag)):
+        if os.path.exists(flag):
+            os.remove(flag)
+        return preview(send="--no-send" not in args)
 
     if not SERVICE_KEY:
         print(json.dumps({"error": "G2B_SERVICE_KEY 미설정"}, ensure_ascii=False))
@@ -295,10 +448,7 @@ def main():
         title = re.sub(r"\s+", " ", it.get("bidNtceNm", "") or "")
         kw_hit, lic_hit = [], []
         if suf in CFG["keyword_scope"]:
-            t = title
-            for ex in EXC:
-                t = ex.sub(" ", t)          # 제외어는 공백으로 치환(붙여쓰기 재생성 방지)
-            kw_hit = [k for k, pt in KWP if pt.search(t)]
+            kw_hit = kw_of(title)
         if suf in CFG["license_scope"]:
             lic_hit = sorted({nm for nm in lic.get(no, ()) if any(k in nm for k in CFG["license_keywords"])})
         if not (kw_hit or lic_hit) or kind == "취소공고":
@@ -315,38 +465,32 @@ def main():
     for no in [k for k, n in db.items() if (due_of(n) or now) < now - timedelta(days=30)]:
         del db[no]
 
-    active = [n for n in db.values() if is_active(n, now)]
+    active = [n for n in db.values() if is_active(n, now) and relevant(n)]
 
-    # 5) 카톡 — 신규는 공고별 즉시, 아침 첫 실행엔 현황 1통 추가
+    # 5) 카톡 — 핵심 신규는 공고별 즉시, 참고 공고는 아침 현황·페이지에만. 아침 첫 실행엔 현황 1통 추가
     pend_nos = st.get("pending", [])
     pending  = [db[no] for no in pend_nos if no in db and is_active(db[no], now)]
-    to_send  = pending + [n for n in new if n["no"] not in pend_nos]
+    to_send  = pending + [n for n in new if n["no"] not in pend_nos and tier_of(n)[0] == "core"]
     today    = now.strftime("%Y-%m-%d")
     want_digest = force_digest or (CFG.get("digest_hour") is not None and now.hour >= CFG["digest_hour"]
                                    and st.get("last_digest") != today)
 
-    msgs = []     # (문안, 링크, 대상 공고번호들)
+    msgs = []     # (문안, 링크, 대상 공고번호들, 목록형 템플릿 또는 None)
     if len(to_send) > MAX_EACH:
-        msgs.append((msg_many(to_send, now), CFG.get("pages_url", ""), [n["no"] for n in to_send]))
+        msgs.append((msg_many(to_send, now), CFG.get("pages_url", ""), [n["no"] for n in to_send], None))
     else:
-        msgs += [(msg_one(n), n["url"], [n["no"]]) for n in to_send]
+        msgs += [(msg_one(n, now), n["url"], [n["no"]], None) for n in to_send]
     if cancelled:
-        msgs.append((msg_cancel(cancelled), CFG.get("pages_url", ""), []))
+        msgs.append((msg_cancel(cancelled), CFG.get("pages_url", ""), [], None))
     if want_digest:
         since = st.get("last_digest_at") or (now - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
         fresh = sorted((n for n in active if n["found"] >= since), key=lambda n: n["posted"], reverse=True)
-        msgs.append((msg_digest(active, fresh, now), CFG.get("pages_url", ""), ["__digest__"]))
+        obj, text = msg_digest(active, fresh, now)
+        msgs.append((text, CFG.get("pages_url", ""), ["__digest__"], obj))
 
     sent, failed = 0, []
     if notify and msgs:
-        import kakao_notify
-        for text, link, nos in msgs:
-            try:
-                kakao_notify.send(text, link, "공고 바로가기" if link and link != CFG.get("pages_url") else "전체 현황")
-                sent += 1
-            except Exception as e:
-                failed += nos
-                print("[error] kakao: %s" % e, file=sys.stderr)
+        sent, failed, _ = deliver(msgs)
 
     # 6) 기록 — 바뀐 게 없으면 파일을 건드리지 않아 커밋도 생기지 않는다(마지막 실행시각은 2시간마다만 갱신)
     if not dry:
@@ -397,7 +541,7 @@ def main():
                       "lookups": lookups, "partial": partial, "window": [bgn, end], "digest": want_digest,
                       "kakao": "%d/%d" % (sent, len(msgs)) if notify else None, "deploy": deploy},
                      ensure_ascii=False))
-    for text, _, _ in msgs:
+    for text, _, _, _ in msgs:
         print("\n" + text)
     if failed:
         sys.exit(2)     # 워크플로를 실패로 표시해 GitHub 메일 알림을 받는다(상태는 위에서 이미 저장)
