@@ -4082,13 +4082,13 @@
 },
 "R26BK01900595": {
 "no": "R26BK01900595",
-"ord": "000",
-"kind": "등록공고",
+"ord": "001",
+"kind": "취소공고",
 "biz": "용역",
 "title": "2027년 부안군 홈페이지 시스템 통합 유지보수 용역[회계연도 시작 전 계약]",
 "org": "전북특별자치도 부안군",
 "dem": "전북특별자치도 부안군",
-"posted": "2026-12-18 17:04:17",
+"posted": "2026-12-22 16:34:48",
 "close": "2026-12-24 11:00:00",
 "open": "2026-12-24 12:00:00",
 "method": "수의계약",
@@ -4097,10 +4097,14 @@
 "회계"
 ],
 "lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900595&bidPbancOrd=000",
+"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900595&bidPbancOrd=001",
 "found": "2026-12-18 18:29",
 "changed": "",
-"status": "open"
+"status": "cancelled",
+"award": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+"tech": "",
+"pr": "",
+"lw": "88"
 },
 "R26BK01916039": {
 "no": "R26BK01916039",
