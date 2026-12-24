@@ -1,26 +1,4 @@
 {
-"R26BK01757334": {
-"no": "R26BK01757334",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 세무종합시스템 운영 및 유지관리",
-"org": "서울특별시",
-"dem": "서울특별시",
-"posted": "2026-10-06 13:44:54",
-"close": "2026-11-24 16:00:00",
-"open": "2026-11-24 17:00:00",
-"method": "제한경쟁",
-"budget": "2530629000",
-"kw": [
-"세무"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01757334&bidPbancOrd=000",
-"found": "2026-10-07 10:39",
-"changed": "",
-"status": "open"
-},
 "R26BK01778242": {
 "no": "R26BK01778242",
 "ord": "000",
@@ -325,28 +303,6 @@
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01825581&bidPbancOrd=001",
 "found": "2026-11-12 14:29",
 "changed": "2026-11-18 09:30",
-"status": "open"
-},
-"R26BK01827722": {
-"no": "R26BK01827722",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "공기업하수도사업특별회계 재산관리시스템 유지관리 사업",
-"org": "서울특별시",
-"dem": "서울특별시",
-"posted": "2026-11-12 17:37:43",
-"close": "2026-11-24 16:00:00",
-"open": "2026-11-24 17:00:00",
-"method": "제한경쟁",
-"budget": "44641000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01827722&bidPbancOrd=000",
-"found": "2026-11-12 17:43",
-"changed": "",
 "status": "open"
 },
 "R26BK01827578": {
@@ -1189,28 +1145,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848293&bidPbancOrd=000",
-"found": "2026-11-23 17:20",
-"changed": "",
-"status": "open"
-},
-"R26BK01849344": {
-"no": "R26BK01849344",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년 물류사업 회계 정산 용역 계약",
-"org": "서울도시철도엔지니어링(주)",
-"dem": "서울도시철도엔지니어링(주)",
-"posted": "2026-11-23 16:57:46",
-"close": "2026-11-24 16:00:00",
-"open": "2026-11-24 17:00:00",
-"method": "수의계약",
-"budget": "9100000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849344&bidPbancOrd=000",
 "found": "2026-11-23 17:20",
 "changed": "",
 "status": "open"
