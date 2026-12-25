@@ -1171,28 +1171,6 @@
 "changed": "",
 "status": "cancelled"
 },
-"R26BK01854593": {
-"no": "R26BK01854593",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년도 매립가스 시설 PSM 자체감사 기술용역",
-"org": "한국지역난방공사 서울중앙지사",
-"dem": "한국지역난방공사 서울중앙지사",
-"posted": "2026-11-25 10:10:21",
-"close": "2026-11-25 12:00:00",
-"open": "2026-11-25 13:00:00",
-"method": "수의계약",
-"budget": "9290600",
-"kw": [
-"감사"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854593&bidPbancOrd=000",
-"found": "2026-11-25 11:03",
-"changed": "",
-"status": "open"
-},
 "R26BK01854707": {
 "no": "R26BK01854707",
 "ord": "000",
@@ -1212,28 +1190,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854707&bidPbancOrd=000",
-"found": "2026-11-25 11:03",
-"changed": "",
-"status": "open"
-},
-"R26BK01850066": {
-"no": "R26BK01850066",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "덕교항 어촌뉴딜사업 정산보고서 회계적정성 검증 용역",
-"org": "한국농어촌공사 경기지역본부 김포지사",
-"dem": "한국농어촌공사 경기지역본부 김포지사",
-"posted": "2026-11-25 10:46:49",
-"close": "2026-11-25 12:00:00",
-"open": "2026-11-25 13:00:00",
-"method": "수의계약",
-"budget": "12100000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850066&bidPbancOrd=000",
 "found": "2026-11-25 11:03",
 "changed": "",
 "status": "open"
