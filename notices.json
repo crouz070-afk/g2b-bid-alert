@@ -281,31 +281,6 @@
 "changed": "",
 "status": "open"
 },
-"R26BK01831265": {
-"no": "R26BK01831265",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026회계연도 재무결산 연구용역",
-"org": "농림축산식품부",
-"dem": "농림축산식품부",
-"posted": "2026-11-16 09:36:05",
-"close": "2026-11-27 10:00:00",
-"open": "2026-11-27 11:00:00",
-"method": "제한경쟁",
-"budget": "50000000",
-"kw": [
-"회계",
-"재무"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831265&bidPbancOrd=000",
-"found": "2026-11-16 09:44",
-"changed": "",
-"status": "open"
-},
 "R26BK01832013": {
 "no": "R26BK01832013",
 "ord": "000",
@@ -325,28 +300,6 @@
 ],
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01832013&bidPbancOrd=000",
-"found": "2026-11-16 14:27",
-"changed": "",
-"status": "open"
-},
-"R26BK01832606": {
-"no": "R26BK01832606",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "항만공사 통합 로드맵 수립 및 법 제도 정비 방안 연구",
-"org": "해양수산부",
-"dem": "해양수산부",
-"posted": "2026-11-16 14:13:29",
-"close": "2026-11-27 10:00:00",
-"open": "2026-11-27 11:00:00",
-"method": "일반경쟁",
-"budget": "400000000",
-"kw": [],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01832606&bidPbancOrd=000",
 "found": "2026-11-16 14:27",
 "changed": "",
 "status": "open"
@@ -379,29 +332,6 @@
 "tech": "80",
 "pr": "20",
 "lw": ""
-},
-"R26BK01833489": {
-"no": "R26BK01833489",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "회원종목단체 외부회계감사 등 용역",
-"org": "대한체육회",
-"dem": "대한체육회",
-"posted": "2026-11-16 16:36:49",
-"close": "2026-11-27 10:00:00",
-"open": "2026-11-27 11:00:00",
-"method": "제한경쟁",
-"budget": "160000000",
-"kw": [
-"회계",
-"감사"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833489&bidPbancOrd=000",
-"found": "2026-11-16 18:40",
-"changed": "",
-"status": "open"
 },
 "R26BK01833957": {
 "no": "R26BK01833957",
@@ -640,30 +570,6 @@
 "found": "2026-11-18 16:53",
 "changed": "",
 "status": "cancelled"
-},
-"R26BK01836550": {
-"no": "R26BK01836550",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2026년도 귀속 연말정산 위탁 용역",
-"org": "한국석유공사",
-"dem": "한국석유공사",
-"posted": "2026-11-19 10:34:25",
-"close": "2026-11-27 10:00:00",
-"open": "2026-11-27 11:00:00",
-"method": "제한경쟁",
-"budget": "34210000",
-"kw": [],
-"lic": [
-"공인회계사사무소/3601",
-"세무법인/3724",
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836550&bidPbancOrd=000",
-"found": "2026-11-19 10:59",
-"changed": "",
-"status": "open"
 },
 "R26BK01842371": {
 "no": "R26BK01842371",
