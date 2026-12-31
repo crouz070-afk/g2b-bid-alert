@@ -1,26 +1,4 @@
 {
-"R26BK01778242": {
-"no": "R26BK01778242",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027년 재외공관 회계행정시스템 운영관리 및 개선",
-"org": "조달청 서울지방조달청",
-"dem": "외교부",
-"posted": "2026-10-19 15:34:04",
-"close": "2026-12-01 10:00:00",
-"open": "2026-12-01 11:00:00",
-"method": "제한경쟁",
-"budget": "1831846000",
-"kw": [
-"회계"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01778242&bidPbancOrd=000",
-"found": "2026-10-19 20:09",
-"changed": "",
-"status": "open"
-},
 "R26BK01791681": {
 "no": "R26BK01791681",
 "ord": "000",
@@ -63,28 +41,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798618&bidPbancOrd=000",
 "found": "2026-10-29 14:46",
-"changed": "",
-"status": "open"
-},
-"R26BK01805331": {
-"no": "R26BK01805331",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "2027~2028년 국세청 감사정보시스템 유지관리 사업",
-"org": "조달청",
-"dem": "국세청",
-"posted": "2026-11-06 09:42:13",
-"close": "2026-12-01 10:00:00",
-"open": "2026-12-01 11:00:00",
-"method": "제한경쟁",
-"budget": "329066360",
-"kw": [
-"감사"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805331&bidPbancOrd=000",
-"found": "2026-11-06 10:46",
 "changed": "",
 "status": "open"
 },
@@ -241,30 +197,6 @@
 "pr": "20",
 "lw": ""
 },
-"R26BK01839112": {
-"no": "R26BK01839112",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "[긴급]한국에너지공과대학교 회계결산지원(PA) 용역",
-"org": "한국에너지공과대학교",
-"dem": "한국에너지공과대학교",
-"posted": "2026-11-18 13:59:12",
-"close": "2026-12-01 10:00:00",
-"open": "2026-12-01 11:00:00",
-"method": "일반경쟁",
-"budget": "80000000",
-"kw": [
-"회계"
-],
-"lic": [
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839112&bidPbancOrd=000",
-"found": "2026-11-18 14:38",
-"changed": "",
-"status": "open"
-},
 "R26BK01839677": {
 "no": "R26BK01839677",
 "ord": "001",
@@ -288,50 +220,6 @@
 "found": "2026-11-18 16:53",
 "changed": "",
 "status": "cancelled"
-},
-"R26BK01842371": {
-"no": "R26BK01842371",
-"ord": "000",
-"kind": "재공고",
-"biz": "용역",
-"title": "LMP 적용에 따른 비수도권 분산 자원의 재무 영향 및 완화 방안 정책 연구",
-"org": "한국지역난방공사",
-"dem": "한국지역난방공사",
-"posted": "2026-11-19 15:02:39",
-"close": "2026-12-01 10:00:00",
-"open": "2026-12-08 11:00:00",
-"method": "제한경쟁",
-"budget": "66000000",
-"kw": [
-"재무"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842371&bidPbancOrd=000",
-"found": "2026-11-19 15:36",
-"changed": "",
-"status": "open"
-},
-"R26BK01842889": {
-"no": "R26BK01842889",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "e-감사시스템 유지보수 및 기능개선",
-"org": "한국가스안전공사",
-"dem": "한국가스안전공사",
-"posted": "2026-11-19 16:39:47",
-"close": "2026-12-01 10:00:00",
-"open": "2026-12-01 11:00:00",
-"method": "제한경쟁",
-"budget": "53460000",
-"kw": [
-"감사"
-],
-"lic": [],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842889&bidPbancOrd=000",
-"found": "2026-11-19 16:54",
-"changed": "",
-"status": "open"
 },
 "R26BK01842879": {
 "no": "R26BK01842879",
@@ -377,29 +265,6 @@
 "lic": [],
 "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843271&bidPbancOrd=000",
 "found": "2026-11-19 18:44",
-"changed": "",
-"status": "open"
-},
-"R26BK01843355": {
-"no": "R26BK01843355",
-"ord": "000",
-"kind": "등록공고",
-"biz": "용역",
-"title": "국가과학기술연구회 추진과제 사업비 위탁정산",
-"org": "조달청 대전지방조달청",
-"dem": "국가과학기술연구회",
-"posted": "2026-11-20 14:28:19",
-"close": "2026-12-01 10:00:00",
-"open": "2026-12-01 11:00:00",
-"method": "제한경쟁",
-"budget": "126260000",
-"kw": [],
-"lic": [
-"공인회계사사무소/3601",
-"회계법인/1200"
-],
-"url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843355&bidPbancOrd=000",
-"found": "2026-11-20 14:28",
 "changed": "",
 "status": "open"
 },
